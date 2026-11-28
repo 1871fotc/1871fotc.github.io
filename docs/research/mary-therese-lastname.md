@@ -16,9 +16,9 @@ search:
 
 ### Headstone
 
-![Fragment of Mary Therese lastname's headstone](../../assets/mary-therese-lastname-headstone.jpg){ width="40%" class="full-width" }
+![Fragment of Mary Therese lastname's headstone](../../assets/dig-finds/mary-therese-lastname-headstone.jpg){ width="40%" class="full-width" }
 
-<small>*Fragment of Mary Therese Bray's headstone discovered in a Toowong Cemetery Archaeological Dig in 2023.* </small>
+<small>*Fragment of Mary Therese lastname's headstone discovered in a Toowong Cemetery Archaeological Dig in ==2023==.* </small>
 
 <!-- 
 - Erected: North Brisbane Burial Grounds, ==?== section. After 26 January 1863
