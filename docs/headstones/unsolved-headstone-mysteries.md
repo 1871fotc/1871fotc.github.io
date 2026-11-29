@@ -32,7 +32,7 @@ Click a picture below to see what we know about a headstone fragment and see if 
 [![](../../assets/dig-finds/sandgate-april-headstone.jpg "Try solve this mystery"){ width="35.4%" class="full-width" loading=lazy }](../research/sandgate-april/)
 
 [![](../../assets/dig-finds/james-yyyy-12-07-headstone.jpg "Try solve this mystery"){ width="50%" class="full-width" loading=lazy }](../research/james-yyyy-12-07/)
-[![](../../assets/dig-finds/j-s-1874-headstone.jpg "Try solve this mystery"){ width="28%" class="full-width" loading=lazy }](../research/j-s-1874/)
+[![](../../assets/dig-finds/j-s-1874-headstone.jpg "Try solve this mystery"){ width="29%" class="full-width" loading=lazy }](../research/j-s-1874/)
    
 ## How to investigate 
 
