@@ -31,8 +31,8 @@ hide:
 > to  <br>
 > the memory of  <br>
 > Joseph William Saville <br>
-> who … death  <br>
-> by fal… ling from <br>
+> who met his death  <br>
+> by falling from … <br>
 > March 7th 186…  <br>
 > aged 37 yea…  
 
