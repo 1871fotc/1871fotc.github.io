@@ -36,7 +36,15 @@ search:
 > son of  <br>
 > James and Sarah Brown <br>
 
+<br>
 
+> of <br> 
+> 23 Dover Street Piccadilly <br>
+> London  <br>
+> who died at the Queen's Hotel  <br>
+> Brisbane <br>
+> 18^th^ March 1866 <br>
+> aged 20 years
 
 
 ### Learn more 
