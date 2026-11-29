@@ -13,9 +13,9 @@ hide:
 
 ### Headstone
 
-![A fragment of Joseph William Saville's headstone](../../assets/dig-finds/joseph-william-saville.jpg){ width="40%" class="full-width" }
+![A fragment of Joseph William Saville's headstone](../../assets/dig-finds/joseph-william-saville-headstone.jpg){ width="40%" class="full-width" }
 
-![A fragment of Joseph William Saville's headstone](../../assets/dig-finds/186x-03-07-headstone.jpg){ width="40%" class="full-width" }
+![A fragment of Joseph William Saville's headstone](../../assets/dig-finds/joseph-william-saville-headstone-2.jpg){ width="40%" class="full-width" }
 
 
 <small>*A fragment of Joseph William Saville's headstone discovered in a Toowong Cemetery Archaeological Dig.*</small>
@@ -32,7 +32,9 @@ hide:
 > the memory of  <br>
 > Joseph William Saville <br>
 > who … death  <br>
-> by fal…  <br>
+> by fal… ling from <br>
+> March 7th 186…  <br>
+> aged 37 yea…  
 
 
 ### Learn more 
