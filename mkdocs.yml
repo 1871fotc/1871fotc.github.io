@@ -63,6 +63,9 @@ theme:
 
 # Customization
 extra:
+  tags:
+    Paddington: paddington
+    Mystery: mystery
   generator: false
   social:
     - icon: fontawesome/solid/envelope
@@ -152,6 +155,7 @@ extra_javascript:
   
 # Plugins
 plugins:
+  - tags
   - search:
       enabled: true
   - social:
