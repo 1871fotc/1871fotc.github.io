@@ -24,7 +24,7 @@ search:
 
 ### Headstone
 
-![Fragment of James lastname's headstone](../../assets/dig-finds/186x-03-07-headstone.jpg){ width="40%" class="full-width" }
+![Fragment of James lastname's headstone](../../assets/dig-finds/james-yyyy-12-07-headstone.jpg){ width="40%" class="full-width" }
 
 <small>*Fragment of James ==lastname=='s headstone discovered in a Toowong Cemetery Archaeological Dig in ==yyyy==.* </small>
 
