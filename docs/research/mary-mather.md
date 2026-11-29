@@ -20,10 +20,10 @@ hide:
 
 <small>*Fragment of Mary Mather's headstone discovered in a Toowong Cemetery Archaeological Dig in 2023.* </small>
 
-<!-- 
+
 - Erected: North Brisbane Burial Grounds, ==?== section. After 26 January 1863
--->
-- Doesn't appear to be recorded as being moved from the North Brisbane Burial Grounds, Reserved Area. 
+- Moved to: North Brisbane Burial Grounds, Reserved Area. ca. 1914. Recorded as M. Mather
+- Demolished and disposed of in: Toowong Cemetery, Portion 29A. 1934
 - Discovered: Toowong Cemetery, Portion 29A near Section 72. May 2023 
 
 ### Inscription
