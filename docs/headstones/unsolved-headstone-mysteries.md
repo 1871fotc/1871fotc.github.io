@@ -7,7 +7,7 @@ search:
 
 #  Unsolved Headstone Mysteries
 
-Since 2006, Friends of Toowong Cemetery and the [University of Queensland](https://social-science.uq.edu.au/undergraduate/archaeology) have uncovered headstone fragments during [archaeological digs](archaeological-digs/).
+Since 2006, Friends of Toowong Cemetery and the [University of Queensland](https://social-science.uq.edu.au/undergraduate/archaeology) have uncovered headstone fragments in our [archaeological digs](archaeological-digs/).
 
 More than 150 lost headstones have been reunited with the people they commemorate. Yet a handful of fragments still refuse to give up their secrets. A few letters. Part of a date, A fragment of a name.
 
