@@ -13,7 +13,10 @@ hide:
 
 ### Headstone
 
-![A fragment of Joseph William Saville's headstone](../../assets/dig-finds/joseph-william-saville.jpg){ width="40%" class="full-width" loading=lazy }
+![A fragment of Joseph William Saville's headstone](../../assets/dig-finds/joseph-william-saville.jpg){ width="40%" class="full-width" }
+
+![A fragment of Joseph William Saville's headstone](../../assets/dig-finds/186x-03-07-headstone.jpg){ width="40%" class="full-width" }
+
 
 <small>*A fragment of Joseph William Saville's headstone discovered in a Toowong Cemetery Archaeological Dig.*</small>
 
