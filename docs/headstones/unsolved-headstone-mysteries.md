@@ -28,11 +28,11 @@ Click a picture below to see what we know about a headstone fragment and see if 
 [![](../../assets/dig-finds/1873-04-28-headstone-2023.jpg "Try solve this mystery"){ width="29%" class="full-width" loading=lazy }](../research/1873-04-28/)
 [![](../../assets/dig-finds/mary-therese-lastname-headstone.jpg "Try solve this mystery"){ width="49.7%" class="full-width" loading=lazy }](../research/mary-therese-lastname/)
 
-![](../../assets/dig-finds/23-dover-st-piccadilly.jpg "Try solve this mystery"){ width="54%" class="full-width" loading=lazy }]
-![](../../assets/dig-finds/sandgate-april.jpg "Try solve this mystery"){ width="35.4%" class="full-width" loading=lazy }]
+![](../../assets/dig-finds/23-dover-st-piccadilly-headstone.jpg "Try solve this mystery"){ width="54%" class="full-width" loading=lazy }]
+![](../../assets/dig-finds/sandgate-april-headstone.jpg "Try solve this mystery"){ width="35.4%" class="full-width" loading=lazy }]
 
-![](../../assets/dig-finds/james-yyyy-12-07.jpg "Try solve this mystery"){ width="50%" class="full-width" loading=lazy }]
-![](../../assets/dig-finds/j-s-1874.jpg "Try solve this mystery"){ width="28%" class="full-width" loading=lazy }]
+![](../../assets/dig-finds/james-yyyy-12-07-headstone.jpg "Try solve this mystery"){ width="50%" class="full-width" loading=lazy }]
+![](../../assets/dig-finds/j-s-1874-headstone.jpg "Try solve this mystery"){ width="28%" class="full-width" loading=lazy }]
    
 ## How to investigate 
 
