@@ -15,6 +15,8 @@ hide:
 
 ![A fragment of Betsy Mather's headstone](../../assets/dig-finds/betsy-mather-headstone-2023.jpg){ width="40%" class="full-width" loading=lazy }
 
+![Fragment of Mary Mather's headstone](../../assets/dig-finds/mary-mather-headstone.jpg){ width="40%" class="full-width" }
+
 <small>*A fragment of Betsy Mather's headstone discovered in Toowong Cemetery Archaeological Digs in 2023.* </small>
 
 - Erected: North Brisbane Burial Grounds, Episcopalian section. After 1 February 1863
@@ -29,7 +31,17 @@ hide:
 > Betsey the beloved wife of <br>
 > Robert Mather  <br>
 > who departed this life  <br>
-> Feb 2 1863 aged 30 years <br>
+> Feb 2 1863 aged 30 years
+
+<br>
+
+> … their daughter  <br>
+> who died Dec. 2 1862  <br>
+> aged 1 year and 6 months <br>
+> also  <br>
+> Mary their daughter <br>
+> who died Jan 26 1863 <br>
+> aged 10 days
 
 
 ### Learn more 
