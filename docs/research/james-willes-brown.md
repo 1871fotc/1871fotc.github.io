@@ -19,7 +19,6 @@ search:
 
 ![James Willes Brown's headstone](../../assets/dig-finds/james-willes-brown-headstone-2-2023.jpg){ width="40%" class="full-width" loading=lazy }
 
-
 <small>*Base of James Willes Brown's headstone discovered in a Toowong Cemetery Archaeological Dig in 2023.* </small>
 
 - Erected: North Brisbane Burial Grounds, Episcopalian section. After 18 March 1866
