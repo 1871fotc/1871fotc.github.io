@@ -21,7 +21,7 @@ hide:
 
 - Erected: North Brisbane Burial Grounds, Episcopalian section. After 1 February 1863
 - Moved to: North Brisbane Burial Grounds, Reserved Area. ca. 1914. Recorded as B. M. Mather
-- Demolished and disposed of in: Toowong Cemetery, Portion 29A. ca. 1930
+- Demolished and disposed of in: Toowong Cemetery, Portion 29A. 1934
 - Discovered: Toowong Cemetery, Portion 29A near Section 72. ca. May 2023
 
 ### Inscription
