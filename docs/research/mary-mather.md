@@ -67,4 +67,4 @@ Note the difference in the death date between the headstone inscription and the 
 > Registration details: 1863/B/1015  <br>
 
 
---8<-- "snippets/mystery-solved.md"
+--8<-- "snippets/add-to-this-story.md"
