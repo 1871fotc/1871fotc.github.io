@@ -61,4 +61,6 @@ Visit Toowong Cemetery:
 - If you wish, we'll acknowledge your contribution on the webpage and in social media.
 - If you used a new research technique, we'll share it  so other volunteers can learn from your approach.
 
---8<-- "snippets/mystery-solved.md"
+<br><br>
+
+[I think I've solved a mystery :lucide-hat-glasses:](mailto:president@fotc.au?subject=I%20think%20I've%20solved%20a%20headstone%20mystery){ .md-button .md-button--primary }
