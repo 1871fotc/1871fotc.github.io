@@ -28,11 +28,12 @@ Click a picture below to see what we know about a headstone fragment and see if 
 [![](../../assets/dig-finds/img-9002-lockyer-headstone-2023.jpg "Try solve this mystery"){ width="39%" class="full-width" loading=lazy }](../research/lockyer/)
 [![](../../assets/dig-finds/186x-03-07-headstone.jpg "Try solve this mystery"){ width="49.6%" class="full-width" loading=lazy }](../research/186x-03-07/)
 
+[![](../../assets/dig-finds/james-yyyy-12-07-headstone.jpg "Try solve this mystery"){ width="50%" class="full-width" loading=lazy }](../research/james-yyyy-12-07/)
+[![](../../assets/dig-finds/j-s-1874-headstone.jpg "Try solve this mystery"){ width="28.5%" class="full-width" loading=lazy }](../research/j-s-1874/)
+
 [![](../../assets/dig-finds/23-dover-st-piccadilly-headstone.jpg "Try solve this mystery"){ width="54%" class="full-width" loading=lazy }](../research/23-dover-st-piccadilly/)
 [![](../../assets/dig-finds/sandgate-april-headstone.jpg "Try solve this mystery"){ width="35.4%" class="full-width" loading=lazy }](../research/sandgate-april/)
 
-[![](../../assets/dig-finds/james-yyyy-12-07-headstone.jpg "Try solve this mystery"){ width="50%" class="full-width" loading=lazy }](../research/james-yyyy-12-07/)
-[![](../../assets/dig-finds/j-s-1874-headstone.jpg "Try solve this mystery"){ width="28.5%" class="full-width" loading=lazy }](../research/j-s-1874/)
    
 ## How to investigate 
 
