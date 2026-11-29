@@ -31,8 +31,8 @@ Click a picture below to see what we know about a headstone fragment and see if 
 ![](../../assets/dig-finds/23-dover-st-piccadilly.jpg "Try solve this mystery"){ width="54%" class="full-width" loading=lazy }]
 ![](../../assets/dig-finds/sandgate-april.jpg "Try solve this mystery"){ width="35.5%" class="full-width" loading=lazy }]
 
-![](../../assets/dig-finds/james-yyyy-12-07.jpg "Try solve this mystery"){ width="40%" class="full-width" loading=lazy }]
-![](../../assets/dig-finds/j-s-1874.jpg "Try solve this mystery"){ width="40%" class="full-width" loading=lazy }]
+![](../../assets/dig-finds/james-yyyy-12-07.jpg "Try solve this mystery"){ width="50%" class="full-width" loading=lazy }]
+![](../../assets/dig-finds/j-s-1874.jpg "Try solve this mystery"){ width="30%" class="full-width" loading=lazy }]
    
 ## How to investigate 
 
