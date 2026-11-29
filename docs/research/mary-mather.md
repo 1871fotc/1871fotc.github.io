@@ -56,6 +56,7 @@ hide:
 > Father/parent's name: Robert Mather  <br>
 > Registration details: 1863/B/1501  <br>
 
+Note the difference in the death date between the headstone inscription and the record below.
 
 - [Death Record - Queensland Government](https://www.familyhistory.bdm.qld.gov.au/details/c909e6893623cf5ed7dae3fd5aeb13c4257d5e0c7e3cbbf59cb9d614ebe58583)
 
