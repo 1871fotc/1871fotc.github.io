@@ -3,6 +3,8 @@ title: John Wood Rendall
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # John Wood Rendall
