@@ -3,7 +3,10 @@ title: William Smith
 description: Williams remains and headstone were relocated from Paddington Cemetery to Toowong Cemetery in June 1881
 hide:
   - toc
-  - navigation 
+  - navigation
+  - tags
+tags:
+  - paddington
 ---
 
 # William Smith
