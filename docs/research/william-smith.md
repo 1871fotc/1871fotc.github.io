@@ -5,7 +5,7 @@ hide:
   - toc
   - navigation
 tags:
-  - paddington
+  - Paddington
 ---
 
 # William Smith
