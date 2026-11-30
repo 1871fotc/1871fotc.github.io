@@ -3,6 +3,8 @@ title: Andrew S Ferguson
 hide:
   - toc
   - navigation
+tags:
+  - Paddington
 ---
 
 !!! warning
@@ -18,14 +20,14 @@ hide:
 
 ### Headstone
 
-![Andrew S Ferguson's headstone](../../assets/dig-finds/andrew-ferguson-and-manwaring-headstone.jpg){ width="40%" class="full-width" loading=lazy }
+![Andrew S Ferguson's headstone](../../assets/dig-finds/andrew-ferguson-and-manwaring-headstone.jpg){ width="40%" class="full-width" }
 
 *<small>Andrew S Ferguson's headstone discovered in a Toowong Cemetery Archaeological Dig in ==20??==.</small>*
 
 - Erected: North Brisbane Burial Grounds, Presbyterian section. After 6 August 1863
 - Moved to: Toowong Cemetery, [10-19-19](https://brisbane.discovereverafter.com/profile/31729164). 19 May 1913
 - Demolished and disposed of: Toowong Cemetery, Portion 29A near Section 72. ca. ==1974==
-- Discovered: Toowong Cemetery, Portion 29A near Section 72. ca. May ==yyyy first discovered==
+- Discovered: Toowong Cemetery, Portion 29A near Section 72. ca. May ==20yy==
 - Moved to [Toowong Cemetery Symbology Display](https://maps.app.goo.gl/yDA2J7YJrrdirAJ4A). ca. 2016
 
 ### Inscription
@@ -35,7 +37,7 @@ hide:
 > Andrew S Ferguson  <br>
 > late of ==place name==, Scotland <br>
 > Who departed this life <br>
-> August 6th 1863  <br>
+> August 6^th^ 1863  <br>
 > aged 30 Years.  <br>
 > 
 > ￼ Blessed are dead who ==die== in the Lord Rev. 14.==16 or 13== <br>
