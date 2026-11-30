@@ -36,14 +36,12 @@ There are 34 portions in Toowong Cemetery, numbered 1 to 30 and also 2A, 7A, 15A
   <figcaption markdown>[Brisbane General Cemetery - Plan of Portion 3 - Hebrews Burial Ground](https://www.archivessearch.qld.gov.au/items/ITM1432136), 15 March 1910 — Queensland State Archives, Item ID ITM1432136. [Download a high resolution version](https://www.archivessearch.qld.gov.au/api/download_file/DR95984)</figcaption>
 </figure>
 
-<!-- not archived
-## Portion 4 map
+## Portion 4, 1910
 
 <figure markdown>
-![Brisbane General Cemetery - Portion 4](../assets/historic-maps/portion-4-19##.jpg){ width="70%" } 
-  <figcaption markdown>[Brisbane General Cemetery - Portion 4](), dd mmmm yyyy — Queensland State Archives, Item Representation ID ####. [Download a high resolution version](../assets/historic-maps/portion-4-yyyy-hi-res.jpeg)</figcaption>
+![Brisbane General Cemetery - Portion 4](../assets/historic-maps/portion-4-1910.jpg){ width="70%" } 
+  <figcaption markdown>Brisbane General Cemetery - Portion 4, 15 March 1910 — Friends of Toowong Cemetery. [Download a high resolution version](../assets/historic-maps/portion-4-1910-hi-res.jpeg)</figcaption>
 </figure>
--->
 
 ## Portion 5 South, 1909
 
