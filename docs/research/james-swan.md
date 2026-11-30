@@ -2,6 +2,8 @@
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # James Swan
