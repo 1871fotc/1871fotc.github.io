@@ -4,7 +4,6 @@ description: Williams remains and headstone were relocated from Paddington Cemet
 hide:
   - toc
   - navigation
-  - tags
 tags:
   - paddington
 ---
