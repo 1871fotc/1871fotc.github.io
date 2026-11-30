@@ -156,9 +156,6 @@ extra_javascript:
 # Plugins
 plugins:
   - tags
-      tags_allowed:
-        - Paddington
-        - Mystery
   - search:
       enabled: true
   - social:
