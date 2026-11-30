@@ -64,8 +64,8 @@ theme:
 # Customization
 extra:
   tags:
-    Paddington: paddington
-    Mystery: mystery
+    paddington: Paddington
+    mystery: Mystery
   generator: false
   social:
     - icon: fontawesome/solid/envelope
