@@ -100,6 +100,8 @@ There are 34 portions in Toowong Cemetery, numbered 1 to 30 and also 2A, 7A, 15A
 
 ## Portion 10 map, ca. 1909
 
+Note the Office & Store, and the now demolished Garage, Forge, and Shelter Shed.
+
 <figure markdown>
 ![Brisbane General Cemetery - Portion 10, ca. 1909](../assets/historic-maps/portion-10-1909.jpg){ width="70%" } 
   <figcaption markdown>[Brisbane General Cemetery - Portion 10](https://www.archivessearch.qld.gov.au/items/ITM1624112), ca. 1909 — Queensland State Archives, Item ID ITM1624112. [Download a high resolution version](../assets/historic-maps/portion-10-1909-hi-res.jpg) </figcaption> <!-- change this link to QSA when they publish the digital representation -->
@@ -158,6 +160,8 @@ There are 34 portions in Toowong Cemetery, numbered 1 to 30 and also 2A, 7A, 15A
 </figure>
 
 ## Portions 16 and 17, 1912
+
+Note the now demolished Nursery, Dam, Bridge, and Portion 10 Shelter Shed.
 
 <figure markdown>
 ![Brisbane General Cemetery - Portions 16 and 17, 1912](../assets/historic-maps/portion-16-17-1912.jpg){ width="70%" class="full-width" } 
