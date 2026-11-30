@@ -3,7 +3,7 @@ hide:
   - toc
   - navigation 
 tags:
-  - Paddington
+  - paddington
 ---
 
 # John Stephen Ferriter
