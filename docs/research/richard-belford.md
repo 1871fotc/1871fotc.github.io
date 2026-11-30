@@ -3,7 +3,7 @@ hide:
   - toc
   - navigation 
 tags:
-  - paddington
+  - Paddington
 ---
 
 # Richard Belford
