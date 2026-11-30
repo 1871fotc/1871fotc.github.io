@@ -1,19 +1,21 @@
 ---
-title: Mary Mellor
+title: Mary Foran Mellor
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 !!! warning
 
     Work in progress. We're checking the ==highlighted text== for accuracy. 
 
-# Mary Mellor
+# Mary Foran Mellor
 
 **Died 17 January 1859**
 
-## Mary Mellor <small>([29A](https://maps.app.goo.gl/tgb8biUeEF9NnF499))</small>
+## Mary Foran Mellor <small>([29A](https://maps.app.goo.gl/tgb8biUeEF9NnF499))</small>
 
 ### Headstone
 
