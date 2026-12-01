@@ -47,6 +47,7 @@ The Paddington Memorial commemorates people originally buried in the North Brisb
 
 >***Lang Park evolved into an iconic inner-city sports ground, with a major redevelopment of the stadium from 2001 to 2003. This resulted in the necessary excavation of sections of the former burial grounds that would be disturbed by construction. A methodical archaeological investigation was undertaken, and the fragmentary remains of 394 unidentified individuals were exhumed from the Episopalian (Anglican), Roman Catholic, and Presbyterian cemeteries. The remains were interred in this memorial in July 2003.***
 
+**[Learn more from Professor Jon Prangnell](https://youtu.be/gJhiQtt-B8I?si=cAGUl8pKmXuWZTfg)**, a researcher in Historical Archaeology and Cultural Heritage at the University of Queensland, member of Friends of Toowong Cemetery, and a member of the team responsible for the excavation of the North Brisbane Burial Grounds.
 
 ## Paddington Cemetery Remains and Headstones moved to Toowong Cemetery { data-search-exclude }
 
