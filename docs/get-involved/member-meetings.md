@@ -14,16 +14,15 @@ All current members are welcome to attend. Not a member? **[Apply to join](join/
 
 | Event | Date | Notes |
 |:--|--:|:--|
-| Member Meeting | 25 November 2026 | Last meeting for 2026 |
 | Member Meeting | 27 January 2027  |  |
 | Member Meeting | 24 February 2027 |  |
 | Member Meeting | 31 March 2027 |  |
 | Member Meeting | 28 April 2027 |  |
 | Member Meeting | 26 May 2027 |  |
-| Member Meeting | 30 June 2027 |  |
+| Member Meeting | ~~30 June 2027~~ | Auditorium not available. Executive Meeting, Sun 27 June |
 | Member Meeting | 28 July 2027 |  |
 | Member Meeting | 25 August 2027 |  |
-| Member Meeting | 29 September 2027 |  |
+| Member Meeting | 13 September 2027 | AGM |
 | Member Meeting | 27 October 2027 |  |
 | Member Meeting | 24 November 2027 |  |
 
