@@ -13,7 +13,7 @@ All current members are welcome to attend. Not a member? **[Apply to join](join/
 ## Upcoming Meetings
 
 | Event | Date | Notes |
-|:--|--:|:--|
+|--:|:--|:--|
 | Member Meeting | 27 January 2027  |  |
 | Member Meeting | 24 February 2027 |  |
 | Member Meeting | 31 March 2027 |  |
@@ -22,6 +22,6 @@ All current members are welcome to attend. Not a member? **[Apply to join](join/
 | Member Meeting | 30 June 2027 |  |
 | Member Meeting | 28 July 2027 |  |
 | Member Meeting | 25 August 2027 |  |
-| Member Meeting | 29 September 2027 |  |
+| Member Meeting | 29 September 2027 | Annual General Meeting |
 | Member Meeting | 27 October 2027 |  |
 | Member Meeting | 24 November 2027 |  |
