@@ -173,11 +173,11 @@ plugins:
   - redirects:
       redirect_maps:
         get-involved/donate.md: donate.md
+        history.md: research/history.md
 #        about/federation-pavilion.md: visit/federation-pavilion.md
 #        guided-tour.md: visit/guided-tour.md
-#        research/find-a-grave.md: find-a-grave.md/index.md
+#        research/find-a-grave.md: find-a-grave.md
 #        walks/index.md: visit/walks.md
-#        history.md: research/history.md
 #        'walks/federation-walk.md': 'stories/federation-walk.md'
 #        'walks/lilian-cooper-walk.md': 'stories/lilian-cooper-walk.md'
 #        'walks/jewish-walk.md': 'stories/jewish-walk.md'
@@ -197,7 +197,7 @@ nav:
     - Symbolism Display: visit/symbolism-display.md
   - Find a Grave: find-a-grave.md
 #    - Find a Grave: index.md
-#   - Get holp cleaning graves: find-a-grave/cleaning.md
+#   - Get help cleaning graves: find-a-grave/cleaning.md
   - Explore Stories:
     - Explore Stories: stories/index.md
 # Publications
