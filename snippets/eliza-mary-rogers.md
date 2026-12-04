@@ -5,7 +5,7 @@ Richard Rogers married Eliza in St Marylebone, Middlesex on Wednesday 18 Februar
 
 After [Richard's death](https:/trove.nla.gov.au/newspaper/article/200509397) at their residence in Springfield, Darling Point, NSW on Friday 9 October 1863, Eliza headed to Brisbane. Eliza bought land in Toowong in 1865 and had a house built, *[Middenbury](https://en.wikipedia.org/wiki/Middenbury_House)*.
 
-![Middenbury house, Toowong](middenbury-toowong-1932.jpg){ width="60%" class="full-width" loading=lazy }
+![Middenbury house, Toowong](../assets/middenbury-toowong-1932.jpg){ width="40%" class="full-width" loading=lazy }
 
 *<small>Middenbury house, Toowong, 1932. - John Oxley Library, State Library of Queensland</small>*
 
