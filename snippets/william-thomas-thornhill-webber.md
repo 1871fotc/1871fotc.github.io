@@ -9,4 +9,8 @@ William arrived in Brisbane on Monday 15 November 1886 aboard the *Leura* and hi
 
 The Right Rev William Thomas Thornhill Webber, DD, Bishop of Brisbane died in the evening of Monday 3 August 1903 at *Bishopsbourne*, Milton and was buried in Toowong the next day. 
 
+![William Thomas Thornhill Webber](../assets/william-thomas-thornhill-webber-1885.jpg]
+
+*<small>[William Thomas Thornhill Webber](https://onesearch.slq.qld.gov.au/permalink/61SLQ_INST/60a0pp/alma99183512869002061) - Brisbane John Oxley Library, State Library of Queensland.</small>*
+
 The Home Secretary's licence for exhumation came through on Friday 16 September 1910 and William was exhumed on Wednesday 21 September 1910. On Saturday 24 September 1910, a ceremony laid William to rest [under the altar](https://trove.nla.gov.au/newspaper/article/186247288) at St John's Cathedral, Ann Street, Brisbane.
