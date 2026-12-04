@@ -4,7 +4,7 @@ Henry Horatio Hadley Kimmance was born to Thomas Kimmance and Mary (née Capon) 
 
 The 1851 English census shows Henry as a footman in Lambeth, Surrey. By the time a sister died in September 1959, Henry was located in Melbourne, Victoria. Henry worked as a steward aboard ASN boats plying the east coast. Henry was based in Sydney, NSW when another sister died in late June 1877. 
 
-On Tuesday 11 September 1877, Henry and another former ASN steward named Rankin [acquired the licence to the ASN Hotel](https://trove.nla.gov.au/newspaper/article/181787875), Mary Street, Brisbane from George Hugh Fishley, until [transferring the licence](https://trove.nla.gov.au/newspaper/article/169505498) on Tuesday 14 October 1879 to J. A. Phillips.
+On Tuesday 11 September 1877, Henry and another former ASN steward named Rankin [acquired the licence to the ASN Hotel](https://trove.nla.gov.au/newspaper/article/181787875), Mary Street, Brisbane from George Hugh Fishley, until [transferring the licence](https://trove.nla.gov.au/newspaper/article/169505498) on Tuesday 14 October 1879 to Jacob A. Phillips.
 
 Henry died in Brisbane on Sunday 28 March 1880 and was buried at Toowong at 3:20pm the next day. 
 
@@ -14,4 +14,4 @@ An exhumation order was approved by the Colonial Secretary on Friday 4 March 188
 
 *<small>A.S.N. Hotel, Mary Street Brisbane licence transferred to Henry Horatio Hadley Kimmance, 1877 - [GENERAL EPITOME](https://nla.gov.au/nla.news-article181787875) (1877, September 15). The Week (Brisbane, Qld. : 1876 - 1934), p. 15.</small>*
 
-*<small>A.S.N. Hotel, Mary Street Brisbane licence transferred to Jacob Phillips, 1879 - [Classified Advertising](https://nla.gov.au/nla.news-article882451) (1879, October 1). The Brisbane Courier (Qld. : 1864 - 1933), p. 6.</small>* 
+*<small>A.S.N. Hotel, Mary Street Brisbane licence applied for by Jacob Phillips, 1879 - [Classified Advertising](https://nla.gov.au/nla.news-article882451) (1879, October 1). The Brisbane Courier (Qld. : 1864 - 1933), p. 6.</small>* 
