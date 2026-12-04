@@ -45,6 +45,7 @@ to the cause of Irish freedom. <br>
 
 - [Kevin Izod O'Doherty, convict Queenslander](https://www.slq.qld.gov.au/research-collections/family-history/convict-queenslanders/kevin-izod-odoherty-convict-queenslander) — State Library or Queensland
 - [Kevin Izod O'Doherty](https://adb.anu.edu.au/biography/odoherty-kevin-izod-4319) — Australian Dictionary of Biography
+- [Exiles undaunted : the Irish rebels, Kevin and Eva O'Doherty](https://www.textqueensland.com.au/item/book/105229c013832e3f9a96f1e9e36957fc) - Patrick, Ross, 1914-2005., Patrick, Heather St. Lucia, Qld. The University of Queensland Press, 1989
 
 
 --8<-- "snippets/add-to-this-story.md"
