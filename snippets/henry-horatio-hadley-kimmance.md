@@ -6,7 +6,7 @@ The 1851 English census shows Henry as a footman in Lambeth, Surrey. By the time
 
 On Tuesday 11 September 1877, Henry and another former ASN steward named Rankin [acquired the licence to the ASN Hotel](https://trove.nla.gov.au/newspaper/article/181787875), Mary Street, Brisbane from George Hugh Fishley, until [transferring the licence](https://trove.nla.gov.au/newspaper/article/169505498) on Tuesday 14 October 1879 to J. A. Phillips.
 
-![A.S.N. Hotel, Mary Street Brisbane licence transferred to Henry Horatio Hadley Kimmance](henry-horatio-hadley-kimmance-hotel-licence-1877){ width="30%" class="full-width" }
+![A.S.N. Hotel, Mary Street Brisbane licence transferred to Henry Horatio Hadley Kimmance](../assets/henry-horatio-hadley-kimmance-hotel-licence-1877.jpg){ width="30%" class="full-width" }
 
 *<small>A.S.N. Hotel, Mary Street Brisbane licence transferred to Henry Horatio Hadley Kimmance - [GENERAL EPITOME](https://nla.gov.au/nla.news-article181787875) (1877, September 15). The Week (Brisbane, Qld. : 1876 - 1934), p. 15.</small>*
 
