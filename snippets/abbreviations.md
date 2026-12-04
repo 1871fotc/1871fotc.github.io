@@ -16,6 +16,8 @@
 
 *[AIF]: Australian Imperial Force
 
+*[ASN]: Australasian Steam Navigation Company
+
 *[AWOL]: Absent Without Official Leave
 
 *[CE]: Civil Engineer
