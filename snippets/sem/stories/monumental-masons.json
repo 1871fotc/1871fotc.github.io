@@ -34,8 +34,10 @@
     ]
   },
   "mentions": [
-    {"@type": "Person","name": "Andrew Lang Petrie","sameAs": "https://en.wikipedia.org/wiki/Andrew_Lang_Petrie"},
-    {"@type": "Object","name": "Caskey Monument","sameAs": "https://en.wikipedia.org/wiki/Caskey_Monument"}
+    {"@type": "Person",
+      "name": "Andrew Lang Petrie",
+      "sameAs": "https://en.wikipedia.org/wiki/Andrew_Lang_Petrie"
+    }
   ]
 }
 </script>
