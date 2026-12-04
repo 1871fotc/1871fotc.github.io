@@ -1,4 +1,4 @@
-## Henry Horatio Hadley KIMMANCE <small>(1‑7‑18)</small>
+## Henry Horatio Hadley Kimmance <small>(1‑7‑18)</small>
 
 Henry Horatio Hadley Kimmance was born to Thomas Kimmance and Mary (née Capon) and baptised in Deal, Kent on Wednesday 11 December 1822. 
 
