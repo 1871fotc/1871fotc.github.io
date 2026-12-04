@@ -6,6 +6,10 @@ The 1851 English census shows Henry as a footman in Lambeth, Surrey. By the time
 
 On Tuesday 11 September 1877, Henry and another former ASN steward named Rankin [acquired the licence to the ASN Hotel](https://trove.nla.gov.au/newspaper/article/181787875), Mary Street, Brisbane from George Hugh Fishley, until [transferring the licence](https://trove.nla.gov.au/newspaper/article/169505498) on Tuesday 14 October 1879 to J. A. Phillips.
 
+![A.S.N. Hotel, Mary Street Brisbane licence transferred to Henry Horatio Hadley Kimmance](henry-horatio-hadley-kimmance-hotel-licence-1877){ width="30%" class="full-width" }
+
+*<small>A.S.N. Hotel, Mary Street Brisbane licence transferred to Henry Horatio Hadley Kimmance - [GENERAL EPITOME](https://nla.gov.au/nla.news-article181787875) (1877, September 15). The Week (Brisbane, Qld. : 1876 - 1934), p. 15.</small>*
+
 Henry died in Brisbane on Sunday 28 March 1880 and was buried at Toowong at 3:20pm the next day. 
 
 An exhumation order was approved by the Colonial Secretary on Friday 4 March 1881 and Henry's body was exhumed on Tuesday 8 March 1881. On Friday 22 July 1881 Henry's body was interred in the Old Ipswich Cemetery, England (F-3-24).
