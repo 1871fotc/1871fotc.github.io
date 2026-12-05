@@ -225,7 +225,6 @@ Individual stories have been grouped into **over 50 themed collections** below. 
 
 ## Work and Industry <!-- Stories by Profession -->
 
-
 - **[Artists][artists]** - discover famous local artists
 - **[Fire fighters][fire-fighters]** - Fire fighters of early Brisbane
 - **[Health Professionals][nurses]** - commemorating Nurses, Doctors and other health professionals 
@@ -264,10 +263,12 @@ Individual stories have been grouped into **over 50 themed collections** below. 
 
 
 ## Everyday Life
+
+- **[Temporary residence][temporary-residence]** - people who were temporarily laid to rest, before finding their final resting place
 - **[One Year: 1923](1923.md)**
-- **[Christmas Shopping 1877][christmas-shopping-1877]** - stories about shop keepers and Christmas in 1877
-- **[The Other Half][the-other-half]** - stories about women who made an impact on Queensland
+- **[Christmas Shopping 1877][christmas-shopping-1877]** - stories about shop keepers and Christmas in 1877 
 - **[Christmas](christmas.md)**
+- **[The Other Half][the-other-half]** - stories about women who made an impact on Queensland
 - **[Erected by Family, Friends and Colleagues](erected-by-friends.md)** 
 - **[At the mercy of the weather](weather.md)** 
 - **[20/20 Vision](2020-vision.md)**  
@@ -354,3 +355,4 @@ Missing stories
 [the-other-half]: the-other-half.md
 
 [Extraordinary Stories]: ../about/extraordinary-stories.md
+[temporary-residence]: temporary-residence.md
