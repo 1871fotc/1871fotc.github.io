@@ -3,7 +3,7 @@
 Frank Gardner and Elizabeth (née Winter)'s daughter, Eliza Mary Gardner, was born in Rogate, Sussex on 13 September 1797.
 Richard Rogers married Eliza in St Marylebone, Middlesex on Wednesday 18 February 1829. Richard worked as an ordnance officer in Ceylon before the family [arrived in Sydney from London](https://trove.nla.gov.au/newspaper/article/2201685) aboard the *British Sovereign* on Friday 11 December 1835.
 
-After [Richard's death](https:/trove.nla.gov.au/newspaper/article/200509397) at their residence in Springfield, Darling Point, NSW on Friday 9 October 1863, Eliza headed to Brisbane. Eliza bought land in Toowong in 1865 and had a house built, *[Middenbury](https://en.wikipedia.org/wiki/Middenbury_House)*.
+After [Richard's death](https://trove.nla.gov.au/newspaper/article/200509397) at their residence in Springfield, Darling Point, NSW on Friday 9 October 1863, Eliza headed to Brisbane. Eliza bought land in Toowong in 1865 and had a house built, *[Middenbury](https://en.wikipedia.org/wiki/Middenbury_House)*.
 
 ![Middenbury house, Toowong](../assets/middenbury-toowong-1932.jpg){ width="40%" class="full-width" loading=lazy }
 
