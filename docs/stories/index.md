@@ -20,23 +20,28 @@ Individual stories have been grouped into **over 50 themed collections** below. 
 
 <div class="grid cards" markdown>  
     
-    
+-   :fontawesome-solid-up-down:{ .lg .middle } **[Temporary Residence][temporary-residence]**
 
+    ---
+
+    Temporary cemetery residents    
+
+ 
 -   :material-face-woman-outline:{ .lg .middle } **[Notable Women][notable-women]**
 
     ---
 
     Women who shaped Queensland
     
-
 <!-- 
+ 
 -   :four_leaf_clover:{ .lg .middle } **[The Irish][irish]**
   
     ---
 
     Stories about the Irish remembered in Toowong Cemetery.
    
--->
+
 
 -   :material-fire:{ .lg .middle } **[Fire! Fire!][fire-fighters]**
   
@@ -94,14 +99,14 @@ Individual stories have been grouped into **over 50 themed collections** below. 
 
     Remembering members of the Royal Australian Navy who gave their lives in service to this country.
 -->
-<!-- Nurses 
+<!-- Nurses -->
 
 -   :fontawesome-solid-user-nurse:{ .lg .middle } **[Nurses and Doctors][nurses]**
   
     ---
 
     Nurses and doctors - some who gave their life in the course of their duties.  
--->
+
 <!--
 -   :fontawesome-solid-person-military-rifle:{ .lg .middle } **[Colonial Conflicts][colonial-conflicts]**
   
@@ -168,7 +173,7 @@ Individual stories have been grouped into **over 50 themed collections** below. 
 
 -->
 
-<!-- December 
+<!-- December -->
 
 -   :octicons-gift-16:{ .lg .middle } **[Christmas Shopping 1877][christmas-shopping-1877]** 
   
@@ -176,9 +181,9 @@ Individual stories have been grouped into **over 50 themed collections** below. 
 
     Read the stories of Brisbane's shopkeepers who helped locals celebrate Christmas in 1877.
 
- -->
+ 
 
-<!-- Brisbane City Council Election March 2024 -->
+<!--  -- Brisbane City Council Election March 2024 
 
 -   :fontawesome-solid-building-columns:{ .lg .middle } **[Brisbane Mayors][brisbane-mayors]**
   
@@ -193,6 +198,7 @@ Individual stories have been grouped into **over 50 themed collections** below. 
 
     Read about the sculpters of Toowong Cemetery's beautiful monuments.
 
+-->
 
 
 </div>
