@@ -30,6 +30,8 @@ The table below lists over 550 people mentioned in our **[Toowong Cemetery stori
 
 ## Find a story { data-search-exclude }
 
+Tip: Click a column to sort.
+
 --8<-- "snippets/story-index-table.html"
 
 ## Download the data
