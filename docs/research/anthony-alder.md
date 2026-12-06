@@ -23,4 +23,5 @@ Anthony died on 20^th^ April 1915 at the age of 76.
 
 ### Learn more
 
-- [Anthony Alder’s skill is depicting natural history subjects](https://www.qagoma.qld.gov.au/stories/anthony-alder-herons-home/) - Queensland Art Gallery | Gallery of Modern Art (QAGOMA) 
+- [Anthony Alder’s skill is depicting natural history subjects](https://www.qagoma.qld.gov.au/stories/anthony-alder-herons-home/) - Queensland Art Gallery | Gallery of Modern Art (QAGOMA)
+- [Memoirs of the Queensland Museum](https://www.museum.qld.gov.au/assets/media/project/qm/qm-website/collections-and-research/memoirs/cultural-memoirs/culture-volume-1/mqm-c1-2-1-mckay.pdf)
