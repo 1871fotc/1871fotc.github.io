@@ -7,7 +7,7 @@ hide:
 
 # Julius Kopp 
 
-**ca. 1834 — 5 January 1866**
+**ca. 1836 — 5 January 1866**
 
 --8<-- "snippets/julius-kopp.md"
 
