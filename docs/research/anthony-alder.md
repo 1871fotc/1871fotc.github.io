@@ -16,7 +16,7 @@ Anthony died on 20^th^ April 1915 at the age of 76.
 
 ![Anthony Alder](../assets/anthony-alder.jpg){ width="30% }
 
-![Illustrated page from the Christmas supplement of The Queenslander, December 8, 1906, p. 61 by Anthony Alder](../assets/anthony-alder-illustration.jpg){ width="30% }
+![Illustrated page from the Christmas supplement of The Queenslander, December 8, 1906, p. 61 by Anthony Alder](../assets/anthony-alder-illustration.jpg){ width="30%" }
 
 
 *<small>[Illustrated page from the Christmas supplement of The Queenslander](https://onesearch.slq.qld.gov.au/permalink/61SLQ_INST/1iola10/alma99183730947702061), December 8, 1906, p. 61 by Anthony Alder</small>*
