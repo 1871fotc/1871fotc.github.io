@@ -13,3 +13,11 @@ An autographed copy of John Gould’s Handbook to the birds of Australia (1865),
 The rail was going north and it was planned to come to Caloundra. He had hoped that the railway would come through to Caloundra but when it did not, plans for the  future of the hotel were dashed. It meant that supplies had to be offloaded at Landsborough Railway and brought by coach and horses the rest of the way. This meant large expense and a depleted profit. The only other alternative was to collect the supplies by boat coming through Pumicestone Passage. 
 
 Anthony died on 20^th^ April 1915 at the age of 76.
+
+![Illustrated page from the Christmas supplement of The Queenslander, December 8, 1906, p. 61 by Anthony Alder](../assets/anthony-alder-illustration.jpg)
+
+*<small>[Illustrated page from the Christmas supplement of The Queenslander](https://onesearch.slq.qld.gov.au/permalink/61SLQ_INST/1iola10/alma99183730947702061), December 8, 1906, p. 61 by Anthony Alder</small>*
+
+### Learn more
+
+- [Anthony Alder’s skill is depicting natural history subjects](https://www.qagoma.qld.gov.au/stories/anthony-alder-herons-home/) - Queensland Art Gallery | Gallery of Modern Art (QAGOMA) 
