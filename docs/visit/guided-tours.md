@@ -26,7 +26,7 @@ There's no need to book, just meet under the flagpole in Canon Garland Place at 
 
 ## Upcoming Guided Tours
 
-Our next tour is on **Sunday 7 January 2027**, and is titled **'Across the Ditch - Aotearoa'**.
+Our next tour is on **Sunday 7 February 2027**, and is titled **'Across the Ditch - Aotearoa'**.
 
 The tour is limited to 20 people. 
 
