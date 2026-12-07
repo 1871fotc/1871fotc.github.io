@@ -3,6 +3,8 @@ title: Caroline Sophia Comyn Vallack
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # Caroline Sophia Comyn Vallack
