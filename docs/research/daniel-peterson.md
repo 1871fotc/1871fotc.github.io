@@ -3,6 +3,8 @@ title: Daniel Peterson
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # Daniel Peterson
