@@ -3,6 +3,8 @@ title: Charles Haynes Barlee
 hide:
   - toc
   - navigation
+tags:
+  - Paddington
 ---
 
 
