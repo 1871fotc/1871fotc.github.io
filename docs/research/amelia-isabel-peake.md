@@ -3,6 +3,8 @@ title: Amelia Isabel Peake
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # Amelia Isabel Peake
