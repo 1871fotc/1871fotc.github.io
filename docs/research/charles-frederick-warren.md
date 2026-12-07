@@ -3,6 +3,8 @@ title: Charles Frederick Warren
 hide:
   - toc
   - navigation  
+tags:
+  - Paddington
 ---
 
 # Charles Frederick Warren  
