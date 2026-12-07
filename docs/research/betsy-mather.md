@@ -3,6 +3,8 @@ title: Betsy Mather
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # Betsy Mather
