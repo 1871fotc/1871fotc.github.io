@@ -3,6 +3,8 @@ title: Agatha Katherine Cockle
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # Agatha Katherine Cockle
