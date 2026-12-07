@@ -3,6 +3,8 @@ title: Archer Ashley Ryland
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # Archer Ashley Ryland
