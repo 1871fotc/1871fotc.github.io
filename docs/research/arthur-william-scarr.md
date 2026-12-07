@@ -3,6 +3,8 @@ title: Arthur William Scarr
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # Arthur William Scarr
