@@ -50,3 +50,8 @@ Download the Story Index as a <a href="../../assets/data/story-index.csv" downlo
 !!! warning "Excel does not process dates correctly"
 
     If you open the .csv file using Microsoft Excel, be aware that it tries to be helpful and automatically adjust the date formats. It doesn't do this well and can corrupt dates. It also doesn't handle characters like "ü" very well. We suggest you consider using another tool.
+
+<figure markdown>
+  ![State Library of Queensland's reading room, Brisbane, 1902](../assets/slq-reading-room-1902-16x9.jpg){ width="99%" align=left }
+  <figcaption markdown>[State Library of Queensland's reading room, Brisbane, 1902](http://onesearch.slq.qld.gov.au/permalink/f/1upgmng/slq_alma21298102690002061) — State Library of Queensland. Cropped.</figcaption>
+</figure>    
