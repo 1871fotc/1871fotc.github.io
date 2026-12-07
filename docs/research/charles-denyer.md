@@ -3,6 +3,8 @@ title: Charles Denyer
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 
