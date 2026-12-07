@@ -3,8 +3,8 @@ title: Caroline Jane Blakeney
 hide:
   - toc
   - navigation 
-search:
-  exclude: true
+tags:
+  - Paddington
 ---
 
 
@@ -16,7 +16,7 @@ search:
 
 ### Headstone
 
-![Caroline Jane Blakeney's headstone](../../assets/dig-finds/caroline-jane-blakeney-headstone-2016.jpg){ width="40%" class="full-width" loading=lazy }
+![Caroline Jane Blakeney's headstone](../../assets/dig-finds/caroline-jane-blakeney-headstone-2016.jpg){ width="40%" class="full-width" }
 
 <small>*A fragment of Caroline Jane Blakeney's headstone discovered in a Toowong Cemetery Archaeological Dig in 2016.* </small>
 
