@@ -3,6 +3,8 @@ title: Allan Ravenscroft Wettenhall
 hide:
   - toc
   - navigation  
+tags:
+  - Paddington
 ---
 
 # Allan Ravenscroft Wettenhall
