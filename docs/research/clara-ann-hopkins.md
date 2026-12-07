@@ -3,6 +3,8 @@ title: Clara Ann Hopkins
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # Clara Ann Hopkins
