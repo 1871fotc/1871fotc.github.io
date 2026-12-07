@@ -2,7 +2,9 @@
 title: Walter Brisbane Winship
 hide:
   - toc
-  - navigation 
+  - navigation
+tags:
+  - Paddington    
 ---
 
 !!! warning
