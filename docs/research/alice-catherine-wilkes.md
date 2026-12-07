@@ -2,7 +2,9 @@
 title: Alice Catherine Wilkes
 hide:
   - toc
-  - navigation 
+  - navigation
+tags:
+  - Paddington    
 ---
 
 # Alice Catherine Wilkes
