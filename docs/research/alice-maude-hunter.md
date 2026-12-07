@@ -3,6 +3,8 @@ title: Alice Maude Hunter
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # Alice Maude Hunter
