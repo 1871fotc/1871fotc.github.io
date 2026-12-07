@@ -2,7 +2,9 @@
 title: Algernon Guthrie Mylne
 hide:
   - toc
-  - navigation 
+  - navigation
+tags:
+  - Paddington
 ---
 
 # Algernon Guthrie Mylne
