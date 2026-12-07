@@ -3,6 +3,8 @@ title: Dora Ethelind Lamonnerie Broughton
 hide:
   - toc
   - navigation
+tags:
+  - Paddington
 ---
 
 !!! warning
