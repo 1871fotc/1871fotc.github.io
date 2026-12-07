@@ -3,6 +3,8 @@ title: Charlotte Greenwood
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # Charlotte Greenwood
