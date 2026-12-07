@@ -3,6 +3,8 @@ title: Charlotte Letitia Franklin
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # Charlotte Letitia Franklin
