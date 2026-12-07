@@ -3,6 +3,8 @@ title: Benjamin Henry Tayler
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 
