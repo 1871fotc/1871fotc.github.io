@@ -3,6 +3,8 @@ title: Alfred Compigne
 hide:
   - toc
   - navigation
+tags:
+  - Paddington
 ---
 
 !!! warning
