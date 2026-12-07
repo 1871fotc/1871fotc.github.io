@@ -3,6 +3,8 @@ title: Catherine Isabella Fraser
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 
