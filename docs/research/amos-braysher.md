@@ -3,6 +3,8 @@ title: Amos Braysher
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # Amos Braysher
