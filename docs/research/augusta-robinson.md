@@ -3,6 +3,8 @@ title: Augusta Robinson
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 
