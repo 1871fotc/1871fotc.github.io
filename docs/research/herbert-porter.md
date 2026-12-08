@@ -3,6 +3,8 @@ title: Herbert Porter
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # Herbert Porter
