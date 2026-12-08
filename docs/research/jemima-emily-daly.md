@@ -3,8 +3,8 @@ title: Jemima Emily Daly
 hide:
   - toc
   - navigation 
-search:
-  exclude: true
+tags:
+  - Paddington
 ---
 
 # Jemima Emily Daly
@@ -15,7 +15,7 @@ search:
 
 ### Headstone
 
-![A fragment of Jemima Emily Daly's headstone](../../assets/dig-finds/jemima-emily-daly-headstone-2021.jpg){ width="40%" class="full-width" loading=lazy }
+![A fragment of Jemima Emily Daly's headstone](../../assets/dig-finds/jemima-emily-daly-headstone-2021.jpg){ width="40%" class="full-width" }
 
 <small>*A fragment of Jemima Emily Daly's headstone discovered in a Toowong Cemetery Archaeological Dig in 2021.* </small>
 
@@ -57,8 +57,6 @@ search:
 
 > DEATHS. <br>
 > DALY.—On the 28th April, at Sandgate, of fever, Jemima, Emily, fifth daughter of the late J. Daly, and sister of T. W. Daly, of Brisbane, solicitor, in her 17th year. <br>
-
-
 
 
 --8<-- "snippets/add-to-this-story.md"
