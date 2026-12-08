@@ -3,6 +3,8 @@ title: Emily Matilda Thomson
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # Emily Matilda Thomson
