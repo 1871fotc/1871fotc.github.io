@@ -3,6 +3,8 @@ title: Joseph Thompson
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # Joseph Thompson
