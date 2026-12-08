@@ -3,6 +3,8 @@ title: Frederick Atlantic Barrington
 hide:
   - toc
   - navigation
+tags:
+  - Paddington
 ---
 
 # Frederick Atlantic Barrington
