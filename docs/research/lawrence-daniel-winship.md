@@ -3,6 +3,8 @@ title: Lawrence Daniel Winship
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 !!! warning
