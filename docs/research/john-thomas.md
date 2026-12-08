@@ -3,6 +3,8 @@ title: John Thomas
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # John Thomas
