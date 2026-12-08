@@ -3,6 +3,8 @@ title: Eliza Hartnoll
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # Eliza Hartnoll
