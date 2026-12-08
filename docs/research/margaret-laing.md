@@ -3,6 +3,8 @@ title: Margaret Laing
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # Margaret Laing
