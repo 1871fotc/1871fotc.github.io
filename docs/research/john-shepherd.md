@@ -3,6 +3,8 @@ title: John Shepherd
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # John Shepherd
