@@ -3,6 +3,8 @@ title: John Wilson
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # John Wilson
