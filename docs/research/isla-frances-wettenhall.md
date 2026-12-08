@@ -3,6 +3,8 @@ title: Isla Frances Wettenhall
 hide:
   - toc
   - navigation  
+tags:
+  - Paddington
 ---
 
 # Isla Frances Wettenhall
