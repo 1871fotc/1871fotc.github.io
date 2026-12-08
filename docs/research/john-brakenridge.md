@@ -3,6 +3,8 @@ title: John Brakenridge
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # John Brakenridge
