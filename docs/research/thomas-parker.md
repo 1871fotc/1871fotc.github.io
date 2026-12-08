@@ -3,6 +3,8 @@ title: Thomas Parker
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # Thomas Parker
