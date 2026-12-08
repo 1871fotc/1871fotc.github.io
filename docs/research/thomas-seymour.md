@@ -3,6 +3,8 @@ title: Thomas Seymour
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # Thomas Seymour
