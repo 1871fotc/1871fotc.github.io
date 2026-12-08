@@ -3,6 +3,8 @@ title: Richard Henry Watson
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # Richard Henry Watson
