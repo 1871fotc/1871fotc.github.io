@@ -48,6 +48,14 @@ tags:
 
 ### Learn more 
 
+- [Marriage Record - Queensland Government](https://www.familyhistory.bdm.qld.gov.au/details/335c512b12582cdcbed836c2c5bc9e5f0e78af8acfb385b0042e958dff78959b)
+
+> Marriage registration: Emily O'Reilly <br>
+> Marriage date: 19/12/1866 <br>
+> Spouse's name: Edmund Morris Lockyer <br>
+> Registration details: 1866/B/1952 <br>
+
+
 - [Death Record - Queensland Government](https://www.familyhistory.bdm.qld.gov.au/details/d35aa2643b520c6b1a8642ef89d9963bde465c1d6600a359e2a3e98716cd632b)
 
 > Death registration: Edmund Morris Lockyer <br>
