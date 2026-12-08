@@ -3,6 +3,8 @@ title: William Crack
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # William Crack
