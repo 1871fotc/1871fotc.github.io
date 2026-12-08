@@ -3,6 +3,8 @@ title: Samuel Hodge
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # Samuel Hodge
