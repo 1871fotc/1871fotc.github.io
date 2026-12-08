@@ -3,6 +3,8 @@ title: Mary McQuacker
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 
