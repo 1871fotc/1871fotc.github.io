@@ -3,6 +3,8 @@ title: Joseph William Saville
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # Joseph William Saville
