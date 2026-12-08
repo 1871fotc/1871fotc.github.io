@@ -3,6 +3,8 @@ title: John Wallace Barnett
 hide:
   - toc
   - navigation
+tags:
+  - Paddington
 ---
 
 # John Wallace Barnett
