@@ -3,6 +3,8 @@ title: Frederick Robert Carter
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # Frederick Robert Carter
