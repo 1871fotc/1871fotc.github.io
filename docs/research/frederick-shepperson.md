@@ -3,6 +3,8 @@ title: Frederick Shepperson
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # Frederick Shepperson
