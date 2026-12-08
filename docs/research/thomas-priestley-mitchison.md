@@ -3,6 +3,8 @@ title: Thomas Priestley Mitchison
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # Thomas Priestley Mitchison
