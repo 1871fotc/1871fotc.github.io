@@ -9,7 +9,7 @@ tags:
 
 # Edmund Morris Lockyer
 
-**ca. 1810 — 28 June 1872**
+**5 July 1809 — 28 June 1872**
 
 ##  Edmund Morris Lockyer <small>([29A](https://maps.app.goo.gl/tgb8biUeEF9NnF499))</small>
 
