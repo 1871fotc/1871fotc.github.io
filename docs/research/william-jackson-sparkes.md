@@ -3,6 +3,8 @@ title: William Jackson Sparkes
 hide:
   - toc
   - navigation  
+tags:
+  - Paddington
 ---
 
 # William Jackson Sparkes
