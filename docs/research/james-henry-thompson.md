@@ -3,6 +3,8 @@ title: James Henry Thompson
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # James Henry Thompson
