@@ -3,6 +3,8 @@ title: Duncan Francis Yaldwyn
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # Duncan Francis Yaldwyn
