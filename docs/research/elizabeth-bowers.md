@@ -3,6 +3,8 @@ title: Elizabeth Bowers
 hide:
   - toc
   - navigation  
+tags:
+  - Paddington
 ---
 
 # Elizabeth Bowers
