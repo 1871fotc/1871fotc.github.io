@@ -3,6 +3,8 @@ title: Henry Arthur Herbert
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # Henry Arthur Herbert
