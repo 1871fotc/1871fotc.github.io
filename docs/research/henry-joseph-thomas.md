@@ -3,6 +3,8 @@ title: Henry Joseph Thomas
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # Henry Joseph Thomas
