@@ -3,6 +3,8 @@ title: Ernest Victor Williams
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # Ernest Victor Williams
