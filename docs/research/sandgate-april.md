@@ -3,8 +3,6 @@ title: Unknown Sandgate April
 hide:
   - toc
   - navigation
-search:
-  exclude: true
 ---
 
 !!! warning
@@ -41,6 +39,15 @@ search:
 > at Sandgate <br>
 > ^th^ April  <br>
 
+
+### Leads
+
+[Family Notices](https://nla.gov.au/nla.news-article1382552) (1874, April 30). The Brisbane Courier (Qld. : 1864 - 1933), p. 2. 
+
+> DEATHS. <br>
+> DALY.—On the 28th April, at Sandgate, of fever, Jemima, Emily, fifth daughter of the late J. Daly, and sister of T. W. Daly, of Brisbane, solicitor, in her 17th year.
+
+We've found Jemima Emily Daly who may share this headstone. 
 <!-- 
 ### Learn more 
 
