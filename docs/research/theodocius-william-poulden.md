@@ -3,6 +3,8 @@ title: Theodocius William Poulden
 hide:
   - toc
   - navigation
+tags:
+  - Paddington
 ---
 
 !!! warning
