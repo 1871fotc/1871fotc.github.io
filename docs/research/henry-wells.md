@@ -3,6 +3,8 @@ title: Henry Wells
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # Henry Wells
