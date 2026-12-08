@@ -3,6 +3,8 @@ title: Julius Kopp
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # Julius Kopp 
