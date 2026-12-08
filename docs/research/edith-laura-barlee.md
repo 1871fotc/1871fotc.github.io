@@ -3,6 +3,8 @@ title: Edith Laura Barlee
 hide:
   - toc
   - navigation
+tags:
+  - Paddington
 ---
 
 
