@@ -3,6 +3,8 @@ title: John Proud
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # John Proud
