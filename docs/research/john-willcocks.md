@@ -3,6 +3,8 @@ title: John Willcocks
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # John Willcocks
