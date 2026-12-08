@@ -3,6 +3,8 @@ title: Ernest Alexander Cairncross
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # Ernest Alexander Cairncross
