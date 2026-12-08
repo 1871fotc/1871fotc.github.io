@@ -3,6 +3,8 @@ title: Henry James Walsh
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # Henry James Walsh
