@@ -3,6 +3,8 @@ title: Edward Humphrey Barlee
 hide:
   - toc
   - navigation
+tags:
+  - Paddington
 ---
 
 # Edward Humphrey Barlee
