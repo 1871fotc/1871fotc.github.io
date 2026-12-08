@@ -16,6 +16,7 @@ tags:
 ### Headstone
 
 ![Fragment of Edmund Morris Lockyer's headstone](../../assets/dig-finds/edmund-morris-lockyer-headstone-2012.jpg){ width="40%" class="full-width" } 
+
 ![Fragment of Edmund Morris Lockyer's headstone](../../assets/dig-finds/img-9002-lockyer-headstone-2023.jpg){ width="40%" class="full-width" }
 
 <small>*Top: Fragments of Edmund Morris Lockyer's headstone discovered in a Toowong Cemetery Archaeological Dig in 2012.* </small> <br>
