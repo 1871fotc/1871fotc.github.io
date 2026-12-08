@@ -3,6 +3,8 @@ title: Richard Stanley Mosse
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # Richard Stanley Mosse
