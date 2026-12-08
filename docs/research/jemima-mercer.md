@@ -1,15 +1,17 @@
 ---
-title: Jemima Mercer
+title: Jemima French Mercer
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
-# Jemima Mercer
+# Jemima French Mercer
 
 **ca. 1847 — 15 February 1861**
 
-## Jemima Mercer <small>([29A](https://maps.app.goo.gl/tgb8biUeEF9NnF499))</small>
+## Jemima French Mercer <small>([29A](https://maps.app.goo.gl/tgb8biUeEF9NnF499))</small>
 
 ### Headstone
 
