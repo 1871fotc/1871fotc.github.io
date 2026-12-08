@@ -3,6 +3,8 @@ title: Harry Beauchamp Unwin
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # Harry Beauchamp Unwin
