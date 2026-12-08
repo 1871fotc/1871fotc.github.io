@@ -13,9 +13,14 @@ hide:
 
 ### Headstone
 
-![Fragments of Edmund Morris Lockyer's headstone](../../assets/dig-finds/edmund-morris-lockyer-headstone-2012.jpg){ width="40%" class="full-width" loading=lazy }
+![Fragment of Edmund Morris Lockyer's headstone](../../assets/dig-finds/edmund-morris-lockyer-headstone-2012.jpg){ width="40%" class="full-width" }
 
-<small>*Fragments of Edmund Morris Lockyer's headstone discovered in a Toowong Cemetery Archaeological Dig in 2012.* </small>
+![Fragment of Edmund Morris Lockyer's headstone](../../assets/dig-finds/img-9002-lockyer-headstone-2023.jpg){ width="40%" class="full-width" }
+
+<small>*Top: Fragments of Edmund Morris Lockyer's headstone discovered in a Toowong Cemetery Archaeological Dig in 2012.* </small>
+
+<small>*Bottom: Fragment of Edmund Morris Lockyer's headstone discovered in a Toowong Cemetery Archaeological Dig in 2023.* </small>
+
 
 - Erected: North Brisbane Burial Grounds, Episcopalian section. After 28 June 1872
 - Moved to: North Brisbane Burial Grounds,  Reserved Area. ca. 1914. Recorded as E. M. Lockyer
@@ -33,6 +38,12 @@ hide:
 > The Lord gave and … <br>
 > hath taken away; blessed be <br>
 > the name of the Lord. Job i.21
+
+<br>
+
+> …idow  <br>
+> … Lockyer  <br>
+
 
 ### Learn more 
 
