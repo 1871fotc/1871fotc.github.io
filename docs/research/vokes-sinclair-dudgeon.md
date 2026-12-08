@@ -3,6 +3,8 @@ title: Vokes Sinclair Dudgeon
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # Vokes Sinclair Dudgeon
