@@ -3,6 +3,8 @@ title: George Whitelock Maling
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # George Whitelock Maling
