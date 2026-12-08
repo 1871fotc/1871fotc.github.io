@@ -3,6 +3,8 @@ title: Thomas Hole
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # Thomas Hole
