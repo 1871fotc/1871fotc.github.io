@@ -3,6 +3,8 @@ title: John Brougham Copeland
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # John Brougham Copeland
