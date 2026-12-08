@@ -3,6 +3,8 @@ title: Mary Ann Smith
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 
