@@ -2,7 +2,9 @@
 title: Edward Rice Thomas
 hide:
   - toc
-  - navigation 
+  - navigation
+tags:
+  - Paddington
 ---
 
 # Edward Rice Thomas
