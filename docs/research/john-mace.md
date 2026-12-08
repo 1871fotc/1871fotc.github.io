@@ -3,6 +3,8 @@ title: John Mace
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # John Mace
