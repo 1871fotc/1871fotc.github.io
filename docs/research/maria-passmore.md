@@ -3,6 +3,8 @@ title: Maria Passmore
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # Maria Passmore
