@@ -3,8 +3,8 @@ title: Thomas Ritchie
 hide:
   - toc
   - navigation 
-search:
-  exclude: true
+tags:
+  - Paddington
 ---
 
 # Thomas Ritchie
@@ -15,7 +15,7 @@ search:
 
 ### Headstone
 
-![Thomas Ritchie's headstone](../../assets/dig-finds/eliza-jane-and-thomas-ritchie-headstone-2023.jpg){ width="40%" class="full-width" loading=lazy }
+![Thomas Ritchie's headstone](../../assets/dig-finds/eliza-jane-and-thomas-ritchie-headstone-2023.jpg){ width="40%" class="full-width" }
 
 <small>*Thomas Ritchie's headstone discovered in a Toowong Cemetery Archaeological Dig in 2023.* </small>
 
