@@ -3,7 +3,7 @@ Headstone,First Names,Last Name,Honorific Prefix,Also recorded as,Notes,Denomina
 2,John,Allen,,,,Episcopalian
 2,John,Allen,,,,Episcopalian
 2,W. J.,Allen,,,,Episcopalian
-3,Jackson,Allen,,,Found.,Episcopalian
+3,Jackson,Allen,,,Found. Researching.,Episcopalian
 4,John,Amy,,,,Episcopalian
 5,William Grovenor,Armstrong,,,,Episcopalian
 6,John Lewis,Ashworth,,,Found.,Episcopalian
@@ -17,7 +17,7 @@ Headstone,First Names,Last Name,Honorific Prefix,Also recorded as,Notes,Denomina
 13,Amy Winifred,Barlee,,,Found.,Episcopalian
 13,Edward Humphrey,Barlee,,,Found.,Episcopalian
 13,Edith Laura.,Barlee,,,Found.,Episcopalian
-14,Henry Robert,Barltrop,,,Found.,Episcopalian
+14,Henry Robert,Barltrop,,,Found. Researching.,Episcopalian
 15,Wille J.,Barnes,,,,Episcopalian
 16,John Wallace,Barnett,,,Found.,Episcopalian
 17,John E.,Barney,,,,Episcopalian
@@ -27,14 +27,14 @@ Headstone,First Names,Last Name,Honorific Prefix,Also recorded as,Notes,Denomina
 20,Percival Perkins,Baskerville,,,,Episcopalian
 21,Elizabeth,Bateman,,,,Episcopalian
 22,F. G.,Bennett,,,,Episcopalian
-22,Arthur William,Bennett,,,Found. Arthur William Bennett and infant.,Episcopalian
+22,Arthur William,Bennett,,,Found. Researching. Arthur William Bennett and infant.,Episcopalian
 23,Arthur S.,Bernays,,,,Episcopalian
-24,William,Betz,,,Found.,Episcopalian
+24,William,Betz,,,Found. Researching.,Episcopalian
 25,B. E.,P.,,,,Episcopalian
 26,E. J.,Black,,,,Episcopalian
 26,Thomas,Black,,,,Episcopalian
 27,Caroline Jane,Blakeney,,,Found.,Episcopalian
-28,George Darby,Blanche,,George Danby Blanche,Found.,Episcopalian
+28,George Darby,Blanche,,George Danby Blanche,Found. Researching.,Episcopalian
 29,William B.,Blunt,,,,Episcopalian
 30,T. H.,Bothamley,,,,Episcopalian
 31,Richard,Bower,,,Found.,Episcopalian
@@ -60,15 +60,15 @@ Headstone,First Names,Last Name,Honorific Prefix,Also recorded as,Notes,Denomina
 46,John G.,Chapman,,,,Episcopalian
 47,A. L.,Clarke,,,,Episcopalian
 48,R.,Clarke,,,,Episcopalian
-49,Charles Robert,Clay,,,Found.,Episcopalian
+49,Charles Robert,Clay,,,Found. Researching.,Episcopalian
 50,David,Clifford,,,,Episcopalian
 51,S. J.,Cockerill,,,,Episcopalian
 51,S. J.,Cockerill,,,,Episcopalian
-51,Emma Rosa,Cockerell,,Emma Rosa Cockerill,Found.,Episcopalian
-51,Clarence Charles,Cockerell,,Clarence Charles Cockerill,Found.,Episcopalian
+51,Emma Rosa,Cockerell,,Emma Rosa Cockerill,Found. Researching.,Episcopalian
+51,Clarence Charles,Cockerell,,Clarence Charles Cockerill,Found. Researching.,Episcopalian
 52,Agatha Katherine,Cockle,,,Found.,Episcopalian
 53,H. S. G.,Colfoys,,,,Episcopalian
-54,Alfred,Compigne,,,,Episcopalian
+54,Alfred,Compigne,,,Found.,Episcopalian
 55,Jessie,Compigne,,,,Episcopalian
 56,M.,Connan,,,,Episcopalian
 56,C. L.,Connan,,,,Episcopalian
@@ -82,18 +82,18 @@ Headstone,First Names,Last Name,Honorific Prefix,Also recorded as,Notes,Denomina
 62,William,Crack,,,Found.,Episcopalian
 63,F. C.,Cracknell,,,,Episcopalian
 64,Ernest George Beck Elphinstone,Dalrymple,,,Found.,Episcopalian
-65,Jemima Emily,Daly,,,Found.,Episcopalian
+65,Jemima Emily,Daly,,,Found. Researching.,Episcopalian
 65,E.,Daly,,,,Episcopalian
 66,William,Davey,,,,Episcopalian
-67,Charles Stuart,Davidson,,,Found.,Episcopalian
+67,Charles Stuart,Davidson,,,Found. Researching.,Episcopalian
 68,Julius William,Deedes,,,Found.,Episcopalian
 69,Frank,Deighton,,,,Episcopalian
-70,Charles,Denyer,,,,Episcopalian
+70,Charles,Denyer,,,Found.,Episcopalian
 71,Anne,De Villers,,Ann De Villers,Found.,Episcopalian
 72,T. S.,Dexter,,,,Episcopalian
 72,S. C.,Dexter,,,,Episcopalian
 73,V. H. A.,Dickins,,,,Episcopalian
-74,,Dora,,,,Episcopalian
+74,Dora Ethelind Lamonnerie,Broughton,,,Found.,Episcopalian
 75,M. J.,Dowall,,,,Episcopalian
 76,W. H.,Downey,,,,Episcopalian
 76,Duncan,Downey,,,,Episcopalian
@@ -109,7 +109,7 @@ Headstone,First Names,Last Name,Honorific Prefix,Also recorded as,Notes,Denomina
 86,M. L.,Fairlie,,,,Episcopalian
 87,Richard Charles,Faunce,,,,Episcopalian
 88,Isabella Thomasena Deacon,Ferguson,,,,Episcopalian
-89,James Joseph,Fitzgerald,,,Found.,Episcopalian
+89,James Joseph,Fitzgerald,,,Found. Researching.,Episcopalian
 90,C. J. M. J.,Foot,,,,Episcopalian
 91,Charlotte Letitia,Franklin,,,Found.,Episcopalian
 91,E.,Franklin,,,,Episcopalian
@@ -122,7 +122,7 @@ Headstone,First Names,Last Name,Honorific Prefix,Also recorded as,Notes,Denomina
 96,G. C.,N.,,,,Episcopalian
 97,William H.,Geary,Captain,,,Episcopalian
 97,Susan,Geary,,,,Episcopalian
-98,Joshua,Gillson,,,Found.,Episcopalian
+98,Joshua,Gillson,,,Found. Researching.,Episcopalian
 99,F.,Greenslade,,,,Episcopalian
 100,Charlotte,Greenwood,,,Found.,Episcopalian
 101,Thomas,Grenier,,,Found.,Episcopalian
@@ -180,7 +180,7 @@ Headstone,First Names,Last Name,Honorific Prefix,Also recorded as,Notes,Denomina
 142,M. L.,Lansdown,,,,Episcopalian
 143,C. W.,Lavender,,,,Episcopalian
 144,William,Lewis,,,,Episcopalian
-145,Edward,Linthwaite,,Edward Lewthwaite,Found.,Episcopalian
+145,Edward,Linthwaite,,Edward Lewthwaite,Found. Researching.,Episcopalian
 146,J. M.,Lewthwaite,,,,Episcopalian
 147,Medora A.,Little,,,,Episcopalian
 148,Edmund Morris,Lockyer,,,Found.,Episcopalian
@@ -193,8 +193,8 @@ Headstone,First Names,Last Name,Honorific Prefix,Also recorded as,Notes,Denomina
 155,A.,Marshall,,,,Episcopalian
 156,E.,Mallicot,,,,Episcopalian
 157,William,Marchant,,,,Episcopalian
-158,Betsy Mather,Mather,,,Found.,Episcopalian
-158,M.,Mather,,,,Episcopalian
+158,Betsy,Mather,,,Found.,Episcopalian
+158,Mary,Mather,,,Found.,Episcopalian
 159,George Whitelock,Maling,,George Whitelock Mating,Found.,Episcopalian
 160,Joseph,Matthews,,,Found.,Episcopalian
 161,Charlotte,McKeand,,Charlotte McKand,Found.,Episcopalian
@@ -204,7 +204,7 @@ Headstone,First Names,Last Name,Honorific Prefix,Also recorded as,Notes,Denomina
 165,Mary,Miller,,,,Episcopalian
 166,Thomas Priestley,Mitchison,,Thomas Priestley Mitchinson,Found.,Episcopalian
 167,T. H.,Morgan,,,,Episcopalian
-168,Henry George,Morris,,,Found.,Episcopalian
+168,Henry George,Morris,,,,Episcopalian
 169,William Hugh,Morris,,William Hugh Morriss,Found.,Episcopalian
 170,Richard Stanley,Mosse,,Richard Stanley Morse,Found.,Episcopalian
 171,Michael J.,Murphy,,,,Episcopalian
@@ -248,7 +248,7 @@ Headstone,First Names,Last Name,Honorific Prefix,Also recorded as,Notes,Denomina
 199,A.,Polwarth,,,,Episcopalian
 200,Herbert,Porter,,,Found.,Episcopalian
 200,Edgar,Porter,,,Found.,Episcopalian
-201,T. W.,Poulden,,,,Episcopalian
+201,Theodocius William,Poulden,,,Found.,Episcopalian
 202,Sarah Ann,Pratten,,,Found.,Episcopalian
 203,John,Proud,,,Found.,Episcopalian
 204,John,Radley,,,,Episcopalian
@@ -274,12 +274,12 @@ Headstone,First Names,Last Name,Honorific Prefix,Also recorded as,Notes,Denomina
 216,Louisa Helen,Scarr,,,Found.,Episcopalian
 217,John,Sewell,,,Found.,Episcopalian
 36,Thomas,Seymour,,,Found.,Episcopalian
-218,Frederick Robert Carter,Sharpe,,,Found.,Episcopalian
+218,Frederick Robert Carter,Sharpe,,Frederick Robert Carter,Found.,Episcopalian
 219,E. K.,Shaw,,,,Episcopalian
-220,John Edward,Shaw,,,,Episcopalian
-221,J.,Shepherd,,,,Episcopalian
+220,John Edward,Shaw,,,Found.,Episcopalian
+221,John,Shepherd,,,Found.,Episcopalian
 222,M. A.,Sheppard,,,,Episcopalian
-222,Alfred Henry,Sheppard,,,Found.,Episcopalian
+222,Alfred Henry,Sheppard,,,Found. Researching.,Episcopalian
 223,Harry Dobbin,Shepperson,,,Found.,Episcopalian
 223,Frederick,Shepperson,,,Found.,Episcopalian
 224,C. M.,Sissons,,,,Episcopalian
@@ -317,8 +317,8 @@ Headstone,First Names,Last Name,Honorific Prefix,Also recorded as,Notes,Denomina
 246,Joseph B.,Twopenny,,,,Episcopalian
 247,Edmund B.,Uhr,,,,Episcopalian
 248,Harry Beauchamp,Unwin,,,Found.,Episcopalian
-249,C. S. C.,Vallack,,,,Episcopalian
-250,E.,Verner,,,,Episcopalian
+249,Caroline Sophia Comyn,Vallack,,,Found.,Episcopalian
+250,Elizabeth Jane,Venner,,Elizabeth Verner,Found. Researching.,Episcopalian
 250,E. J.,Verner,,,,Episcopalian
 251,,Verney,,Verner,Found. child,Episcopalian
 252,Robert,Walsh,,,,Episcopalian
@@ -345,7 +345,7 @@ Headstone,First Names,Last Name,Honorific Prefix,Also recorded as,Notes,Denomina
 265,John,Williams,,,,Episcopalian
 266,David,Williams,,,,Episcopalian
 266,William,Williams,,,,Episcopalian
-267,Ernest Victor,Williams,,,,Episcopalian
+267,Ernest Victor,Williams,,,Found.,Episcopalian
 268,Henry,Williams,,,,Episcopalian
 204,Sarah,Williams,,,Found.,Episcopalian
 269,John James,Wilson,,,,Episcopalian
@@ -353,11 +353,11 @@ Headstone,First Names,Last Name,Honorific Prefix,Also recorded as,Notes,Denomina
 271,Robert George,Wonderley,,,,Episcopalian
 272,N.,Woodgate,,,,Episcopalian
 273,John,Woodward,,,Found.,Episcopalian
-274,Mary Ann,Wool,,,,Episcopalian
+274,Mary Ann,Wool,,,Found.,Episcopalian
 275,J. L.,Wyborn,,,,Episcopalian
 276,Jane,Wyville,,,,Episcopalian
 277,Duncan Francis,Yaldwyn,,,Found.,Episcopalian
-278,Thomas Paine,Yeowell,,,Found.,Episcopalian
+278,Thomas Paine,Yeowell,,,Found. Researching.,Episcopalian
 301,Mary Louisa,Albert,,,,Roman Catholic
 301,Jospeh Lino,Albert,,,,Roman Catholic
 302,Elizabeth,Baines,,,,Roman Catholic
@@ -462,7 +462,7 @@ Headstone,First Names,Last Name,Honorific Prefix,Also recorded as,Notes,Denomina
 378,Christopher,Weir,,,,Roman Catholic
 401,William,Anderson,,,,Presbyterian
 402,J. C.,Binney,,,,Presbyterian
-403,Ralph,Black,,,Found.,Presbyterian
+403,Ralph,Black,,,Found. Researching.,Presbyterian
 404,Ann,Boyd,,,,Presbyterian
 405,J. E.,Brimace,,,,Presbyterian
 406,J. D. L.,Brodie,,,,Presbyterian
@@ -477,7 +477,7 @@ Headstone,First Names,Last Name,Honorific Prefix,Also recorded as,Notes,Denomina
 413,P. A.,Campbell,,,almost illegible,Presbyterian
 414,Jane,Campbell,,,,Presbyterian
 415,Marion Flora,Chapman,,,,Presbyterian
-416,George,Christie,,,Found.,Presbyterian
+416,George,Christie,,,Found. Researching.,Presbyterian
 416,S. C.,Christie,,,,Presbyterian
 416,R.,Christie,,,,Presbyterian
 417,James Home,Connor,,,,Presbyterian
@@ -517,15 +517,15 @@ Headstone,First Names,Last Name,Honorific Prefix,Also recorded as,Notes,Denomina
 441,James,Low,,,,Presbyterian
 441,Isabella,Low,,,,Presbyterian
 441,John,Low,,,,Presbyterian
-441,Catherine,Smith,,neé Catherine Low,Found.,Presbyterian
-441,Anthony Gowan,Low,,,Found.,Presbyterian
-441,Ann,Zillman,,neé Annie Low,Found.,Presbyterian
+441,Catherine,Smith,,neé Catherine Low,Found. Researching.,Presbyterian
+441,Anthony Gowan,Low,,,Found. Researching.,Presbyterian
+441,Ann,Zillman,,neé Annie Low,Found. Researching.,Presbyterian
 442,Jessie Campbell,Mackellar,,,,Presbyterian
 443,H. P.,Macknight,,,,Presbyterian
 444,Robert,Manley,,,,Presbyterian
 445,Angus,Matheson,,,,Presbyterian
 446,Jemima French,Mercer,,,Found.,Presbyterian
-447,Alex.,Mowat,,,,Presbyterian
+447,Alexander,Mowat,,,,Presbyterian
 448,John,Muir,,,Found. John Muir and infant.,Presbyterian
 449,Simon,Munro,,,,Presbyterian
 450,George Young,Munro,,,,Presbyterian
@@ -533,7 +533,7 @@ Headstone,First Names,Last Name,Honorific Prefix,Also recorded as,Notes,Denomina
 451,William,Murray,,,,Presbyterian
 452,J.,McIntyre,,,,Presbyterian
 453,Archibald,McMillian,,,,Presbyterian
-454,John,McIntosh,,,Found.,Presbyterian
+454,John,McIntosh,,,Found. Researching.,Presbyterian
 455,Ann,McIvor,,,,Presbyterian
 456,L. W.,McLean,,,,Presbyterian
 457,Mary,McQuaker,,,Found.,Presbyterian
@@ -550,17 +550,17 @@ Headstone,First Names,Last Name,Honorific Prefix,Also recorded as,Notes,Denomina
 455,D. B.,Sang,,,,Presbyterian
 455,J.,Sang,,,,Presbyterian
 455,M.,Sang,,,,Presbyterian
-468,Alexander,Scott,,,Found.,Presbyterian
+468,Alexander,Scott,,,Found. Researching.,Presbyterian
 469,Elizabeth,Scott,,,,Presbyterian
 470,Mary,Scott,,,,Presbyterian
 470,William,Scott,,,,Presbyterian
 471,A. P. E.,Sinclair,,,,Presbyterian
 472,John,Souter,,,,Presbyterian
-473,Margaret,Stewart,,,Found.,Presbyterian
+473,Margaret,Stewart,,,Found. Researching.,Presbyterian
 473,H.,Stewart,,,,Presbyterian
 418,Anna Maria,Thompson,,,,Presbyterian
 474,M. S. S.,Turner,,,,Presbyterian
-475,Margaret,Wallace,,,Found.,Presbyterian
+475,Margaret,Wallace,,,Found. Researching.,Presbyterian
 476,P. N.,Wallace,,,,Presbyterian
 477,Hellen,Walls,,,,Presbyterian
 478,Mary,Warburton,,,Found.,Presbyterian
@@ -658,4 +658,3 @@ Headstone,First Names,Last Name,Honorific Prefix,Also recorded as,Notes,Denomina
 626,Ann Eliza,Young,,,,Baptist
 701,Walter Brisbane,Winship,,,Found. Not recorded as being moved to the Reserved area.,
 702,Lawrence Daniel,Winship,,,Found. Not recorded as being moved to the Reserved area.,
-703,Caroline Sophia,Comyn,,,Found. Not recorded as being moved to the Reserved area.,
