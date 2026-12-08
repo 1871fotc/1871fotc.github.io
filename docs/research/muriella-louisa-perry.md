@@ -3,6 +3,8 @@ title: Muriella Louisa Perry
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # Muriella Louisa Perry
