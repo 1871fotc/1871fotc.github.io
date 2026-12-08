@@ -3,6 +3,8 @@ title: Walter Bushell Smith
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # Walter Bushell Smith
