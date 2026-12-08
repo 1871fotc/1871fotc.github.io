@@ -21,12 +21,14 @@ Click a picture below to see what we know about a headstone fragment and see if 
 [![](../../assets/dig-finds/alexander-campbell-headstone-2021.jpg "Try solve this mystery"){ width="52.65%" class="full-width" }](../research/alexander-campbell/)
 
 [![](../../assets/dig-finds/1873-04-28-headstone-2023.jpg "Try solve this mystery"){ width="29%" class="full-width" loading=lazy }](../research/1873-04-28/)
-[![](../../assets/dig-finds/sandgate-april-headstone.jpg "Try solve this mystery"){ width="40%" class="full-width" loading=lazy }](../research/sandgate-april/)
 
 [![](../../assets/dig-finds/james-yyyy-12-07-headstone.jpg "Try solve this mystery"){ width="50%" class="full-width" loading=lazy }](../research/james-yyyy-12-07/)
 [![](../../assets/dig-finds/j-s-1874-headstone.jpg "Try solve this mystery"){ width="28.5%" class="full-width" loading=lazy }](../research/j-s-1874/)
 
 <!-- 
+
+[![](../../assets/dig-finds/sandgate-april-headstone.jpg "Try solve this mystery"){ width="40%" class="full-width" loading=lazy }](../research/sandgate-april/)
+
 [![](../../assets/dig-finds/img-9002-lockyer-headstone-2023.jpg "Try solve this mystery"){ width="39%" class="full-width" loading=lazy }](../research/lockyer/)
 
 [![](../../assets/dig-finds/186x-03-07-headstone.jpg "Try solve this mystery"){ width="49.6%" class="full-width" loading=lazy }](../research/186x-03-07/)
