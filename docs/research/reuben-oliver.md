@@ -3,6 +3,8 @@ title: Reuben Oliver
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # Reuben Oliver
