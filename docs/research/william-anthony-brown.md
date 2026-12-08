@@ -3,6 +3,8 @@ title: William Anthony Brown
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # William Anthony Brown
