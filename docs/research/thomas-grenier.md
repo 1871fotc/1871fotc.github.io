@@ -3,13 +3,15 @@ title: Thomas Grenier
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # Thomas Grenier
 
 **ca. 1840 — 25 August 1857**
 
-## Thomas Grenier <small>([29A](https://maps.app.goo.gl/tgb8biUeEF9NnF499))</small>
+## Thomas Grenier <small>(God's Acre Historic Cemetery)</small>
 
 ### Headstone
 
