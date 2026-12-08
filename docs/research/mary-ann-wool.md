@@ -3,6 +3,8 @@ title: Mary Ann Wool
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # Mary Ann Wool
