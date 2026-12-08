@@ -3,6 +3,8 @@ title: Henry Rosetta
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # Henry Rosetta
