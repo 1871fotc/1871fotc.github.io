@@ -3,6 +3,8 @@ title: John Sewell
 hide:
   - toc
   - navigation
+tags:
+  - Paddington
 ---
 
 <!-- Research needed. born ca. 1826 -->
