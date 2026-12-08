@@ -3,6 +3,8 @@ title: James William Webster
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # James William Webster
