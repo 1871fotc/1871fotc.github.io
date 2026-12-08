@@ -3,6 +3,8 @@ title: Sarah Ann Pratten
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # Sarah Ann Pratten
