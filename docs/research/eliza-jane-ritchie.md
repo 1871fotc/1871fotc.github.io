@@ -3,6 +3,8 @@ title: Eliza Jane Ritchie
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # Eliza Jane Ritchie
