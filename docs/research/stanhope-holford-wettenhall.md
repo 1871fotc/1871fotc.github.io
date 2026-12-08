@@ -3,6 +3,8 @@ title: Stanhope Holford Wettenhall
 hide:
   - toc
   - navigation  
+tags:
+  - Paddington
 ---
 
 # Stanhope Holford Wettenhall
