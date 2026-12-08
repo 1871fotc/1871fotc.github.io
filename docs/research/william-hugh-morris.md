@@ -3,6 +3,8 @@ title: William Hugh Morris
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # William Hugh Morris
