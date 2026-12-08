@@ -3,6 +3,8 @@ title: George Hutchison
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # George Hutchison
