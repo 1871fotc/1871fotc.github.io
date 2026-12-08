@@ -3,6 +3,8 @@ title: Jessie Bower Keay Guthrie
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # Jessie Bower Keay Guthrie
