@@ -3,6 +3,8 @@ title: James Robert Balfour
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # James Robert Balfour 
