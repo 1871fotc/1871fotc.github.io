@@ -20,7 +20,7 @@ tags:
 ![Fragment of Edmund Morris Lockyer's headstone](../../assets/dig-finds/img-9002-lockyer-headstone-2023.jpg){ width="40%" class="full-width" }
 
 <small>*Top: Fragments of Edmund Morris Lockyer's headstone discovered in a Toowong Cemetery Archaeological Dig in 2012.* </small> <br>
-<small>*Bottom: Fragment of Edmund Morris Lockyer's headstone discovered in a Toowong Cemetery Archaeological Dig in 2023.* </small>
+<small>*Bottom: Fragment of Edmund Morris Lockyer's headstone discovered in a Toowong Cemetery Archaeological Dig in 2023.* </small> <br>
 
 
 - Erected: North Brisbane Burial Grounds, Episcopalian section. After 28 June 1872
