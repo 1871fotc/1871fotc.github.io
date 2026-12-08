@@ -3,6 +3,8 @@ title: Thomas William Hatton
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # Thomas William Hatton
