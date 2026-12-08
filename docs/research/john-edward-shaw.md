@@ -3,6 +3,8 @@ title: John Edward Shaw
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
     
 # John Edward Shaw
