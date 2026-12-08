@@ -3,6 +3,8 @@ title: John Burrow Turner
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # John Burrow Turner
