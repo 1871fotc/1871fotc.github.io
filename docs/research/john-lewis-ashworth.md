@@ -3,6 +3,8 @@ title: John Lewis Ashworth
 hide:
   - toc
   - navigation
+tags:
+  - Paddington
 ---
 
 # John Lewis Ashworth
