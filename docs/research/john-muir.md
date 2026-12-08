@@ -3,6 +3,8 @@ title: John Muir
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # John Muir
