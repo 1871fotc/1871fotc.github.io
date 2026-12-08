@@ -3,6 +3,8 @@ title: Edgar Porter
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # Edgar Porter
