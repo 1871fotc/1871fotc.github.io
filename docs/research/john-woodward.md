@@ -3,6 +3,8 @@ title: John Woodward
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # John Woodward
