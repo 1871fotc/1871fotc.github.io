@@ -3,6 +3,8 @@ title: Edward Holt Nuthall
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # Edward Holt Nuthall
