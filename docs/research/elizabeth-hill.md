@@ -3,6 +3,8 @@ title: Elizabeth Hill
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # Elizabeth Hill
