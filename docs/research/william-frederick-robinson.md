@@ -3,6 +3,8 @@ title: William Frederick Robinson
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # William Frederick Robinson
