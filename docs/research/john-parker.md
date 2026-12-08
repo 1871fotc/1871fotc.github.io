@@ -3,6 +3,8 @@ title: John Parker
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # John Parker
