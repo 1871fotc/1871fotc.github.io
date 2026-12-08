@@ -3,6 +3,8 @@ title: John Christian Edwards
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # John Christian Edwards
