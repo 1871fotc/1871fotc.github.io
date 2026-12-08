@@ -3,6 +3,8 @@ title: James Paish
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # James Paish
