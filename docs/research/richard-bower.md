@@ -3,6 +3,8 @@ title: Richard Bower
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # Richard Bower
