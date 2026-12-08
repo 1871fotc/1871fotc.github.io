@@ -3,6 +3,8 @@ title: Henry Middlemore Garner
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # Henry Middlemore Garner
