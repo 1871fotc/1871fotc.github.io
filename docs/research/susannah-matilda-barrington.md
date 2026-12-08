@@ -3,6 +3,8 @@ title: Susannah Matilda Barrington
 hide:
   - toc
   - navigation
+tags:
+  - Paddington
 ---
 
 # Susannah Matilda Barrington
