@@ -3,6 +3,8 @@ title: Elizabeth Laing
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # Elizabeth Laing
