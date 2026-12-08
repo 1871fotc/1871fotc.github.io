@@ -3,6 +3,8 @@ title: Rose Hannah Sparkes
 hide:
   - toc
   - navigation  
+tags:
+  - Paddington
 ---
 
 # Rose Hannah Sparkes
