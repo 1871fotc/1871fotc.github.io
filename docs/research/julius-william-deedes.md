@@ -3,6 +3,8 @@ title: Julius William Deedes
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # Julius William Deedes
