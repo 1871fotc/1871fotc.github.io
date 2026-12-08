@@ -2,7 +2,9 @@
 title: George Thompson
 hide:
   - toc
-  - navigation 
+  - navigation
+tags:
+  - Paddington
 ---
 
 # George Thompson
