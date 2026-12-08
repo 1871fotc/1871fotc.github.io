@@ -3,6 +3,8 @@ title: Ernest George Beck Elphinston Dalrymple
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # Ernest George Beck Elphinston Dalrymple
