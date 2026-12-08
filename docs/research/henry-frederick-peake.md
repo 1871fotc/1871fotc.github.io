@@ -3,6 +3,8 @@ title: Henry Frederick Peake
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # Henry Frederick Peake
