@@ -37,8 +37,13 @@ tags:
 > 25^th^ April 1872 <br>
 > aged 3 years & 2 months <br>
 > <br>
-> … <br>
-> … <br>
+> … little children and forbid <br>
+> them not, to come unto me.
+> … <!-- (or similar biblical verse, e.g., Mark 10:14 / Luke 18:16) -->
+> <br>
+> The Lord gave, and the Lord hath <br>
+> taken away; blessed be the name of the Lord. 
+> … Job …  <!-- 1:21) -->
 
 ### Learn more 
 
