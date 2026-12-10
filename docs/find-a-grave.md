@@ -25,8 +25,7 @@ Note the plot location which will be 3 numbers in the format, *Portion* - *Secti
 For example, Peter Jackson's grave is located at 5&nbsp;-&nbsp;28/#/1 or Portion 5, Section 28, Grave 1. We simplify this format to 5-28-1.
 
 <figure markdown>
-  ![BCC Memorial search result for Peter Jackson](assets/peter-jackson-memorial-search-result.jpg
-){ width="100%" data-title="BCC Memorial search result for Peter Jackson" data-description="Go to https://brisbane.discovereverafter.com; Choose Toowong Cemetery as the Cemetery Name, Enter the other details you know; Click the Details link and the grave location is displayed."}
+  ![BCC Memorial search result for Peter Jackson](assets/peter-jackson-memorial-search-result.jpg){ width="100%" data-title="BCC Memorial search result for Peter Jackson" data-description="Go to https://brisbane.discovereverafter.com; Choose Toowong Cemetery as the Cemetery Name, Enter the other details you know; Click the Details link and the grave location is displayed."}
   <figcaption markdown>BCC Memorial search result for Peter Jackson</figcaption>
 </figure>
 
