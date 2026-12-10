@@ -31,7 +31,7 @@ The Headstones are listed from left to right. Click a name to read that person's
 19. George Darby Blanche  :fontawesome-solid-book:{ .heart } <!-- ](../research/george-darby-blanche/) -->
 20. [IHS symbol](../headstones/symbols/#ihs-emblem) :fontawesome-solid-dollar-sign:{ .heart }
 21. [Julius Kopp](../research/julius-kopp/)  :fontawesome-solid-music:{ .heart }
-22. [Andrew S Ferguson](../research/andrew-s-ferguson/), Jessie Manwaring, and Samuel Manwaring
+22. [Andrew S Ferguson](../research/andrew-s-ferguson/), [Jessie Manwaring](../research/jessie-manwaring/), and Samuel Manwaring
 23. Francis Downes ￼:fontawesome-solid-anchor:{ .heart } <!-- (not Paddington) https://brisbane.discovereverafter.com/profile/31877981 -->
 
 <br>
