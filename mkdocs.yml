@@ -173,7 +173,6 @@ plugins:
   - redirects:
       redirect_maps:
         get-involved/donate.md: donate.md
-        history.md: research/history.md
         walks/index.md: visit/walks.md
 #        about/federation-pavilion.md: visit/federation-pavilion.md
 #        guided-tour.md: visit/guided-tour.md
