@@ -183,7 +183,12 @@ plugins:
 #        'walks/jewish-walk.md': 'stories/jewish-walk.md'
 #        'walks/mount-blackall-walk.md': 'stories/mount-blackall-walk.md'
 #        contact.md: about/index.md
-
+  - exclude:
+      glob:
+        - about/terms-and-conditions.md
+        - get-involved/subscribe.md
+        - headstones/lost-paddington-headstones-old.md
+        - x-history.md
 
 # Page tree - only 2 levels allowed
 nav:
