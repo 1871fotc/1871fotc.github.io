@@ -3,6 +3,8 @@ title: Alfred Henry Sheppard
 hide:
   - toc
   - navigation 
+tags:
+  - Paddington
 ---
 
 # Alfred Henry Sheppard
