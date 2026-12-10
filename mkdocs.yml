@@ -174,10 +174,10 @@ plugins:
       redirect_maps:
         get-involved/donate.md: donate.md
         history.md: research/history.md
+        walks/index.md: visit/walks.md
 #        about/federation-pavilion.md: visit/federation-pavilion.md
 #        guided-tour.md: visit/guided-tour.md
 #        research/find-a-grave.md: find-a-grave.md
-#        walks/index.md: visit/walks.md
 #        'walks/federation-walk.md': 'stories/federation-walk.md'
 #        'walks/lilian-cooper-walk.md': 'stories/lilian-cooper-walk.md'
 #        'walks/jewish-walk.md': 'stories/jewish-walk.md'
