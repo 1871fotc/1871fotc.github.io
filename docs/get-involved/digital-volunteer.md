@@ -32,4 +32,4 @@ Do as little or a much as you like, when and where it suits you.
 
 A handful of fragments still refuse to give up their secrets. Can you uncover a secret? 
 
-**[Try solve a headstone mystery]](../headstones/unsolved-headstone-mysteries/)**.
+**[Try solve a headstone mystery](../headstones/unsolved-headstone-mysteries/)**.
