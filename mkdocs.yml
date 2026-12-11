@@ -188,6 +188,24 @@ plugins:
         - get-involved/subscribe.md
         - headstones/lost-paddington-headstones-old.md
         - x-history.md
+        - stories/forgotten.md
+        - research/john-frederick-inkson.md
+        - research/john-mccall.md
+        - research/lovatt-davidson.md
+        - research/bartholomew-thomas-sharkey.md
+        - research/walter-hammond.md
+        - research/charles-william-baldwin.md
+        - research/thomas-john-mullen.md
+        - research/henry-frederick-manning.md
+        - research/lord-sidney-horace-dutton.md
+        - research/joseph-slack.md
+        - research/william-goldsmith.md
+        - research/john-hartwell-hammond.md
+        - research/thomas-welsh.md
+        - research/frederick-leslie-finney.md
+        - research/william-kalinovsky.md
+        - research/herbert-john-haines.md
+    
 
 # Page tree - only 2 levels allowed
 nav:
