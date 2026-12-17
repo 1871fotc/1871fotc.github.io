@@ -5,6 +5,7 @@ hide:
   - navigation 
 tags:
   - Paddington
+  - Skew Street
 ---
 
 # Daniel Peterson
@@ -19,7 +20,8 @@ tags:
 
 <small>*Daniel Peterson's headstone discovered in a Toowong Cemetery Archaeological Dig in 2016.* </small>
 
-- Erected: North Brisbane Burial Grounds, Episcopalian section. After 21 January 1855
+- Erected: Skew Street Cemetery, After 21 January 1855
+- Moved to: North Brisbane Burial Grounds, Episcopalian section
 - Moved to: North Brisbane Burial Grounds, Reserved Area. ca. 1914. Recorded as Daniel Peterson
 - Demolished and disposed of in: Toowong Cemetery, Portion 29A. ca. 1930
 - Discovered: Toowong Cemetery, Portion 29A near Section 72.  ca. May 2016
