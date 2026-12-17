@@ -4,7 +4,8 @@ hide:
   - toc
   - navigation
 tags:
-  - Paddington    
+  - Paddington
+  - Skew Street
 ---
 
 # Alice Catherine Wilkes
@@ -19,7 +20,8 @@ tags:
 
 <small>*A fragment of Alice Catherine Wilkes's headstone discovered in a Toowong Cemetery Archaeological Dig in 2023.*</small>
 
-- Erected: North Brisbane Burial Grounds, Episcopalian section. After 23 February 1853 
+- Erected: Skew Street Cemetery, After 23 February 1853 
+- Moved to: North Brisbane Burial Grounds, Episcopalian section
 - Moved to: North Brisbane Burial Grounds, Reserved Area. ca. 1914. Recorded as Alice Catherine Wilkes
 - Demolished and disposed of in: Toowong Cemetery, Portion 29A. ca. 1930
 - Discovered: Toowong Cemetery, Portion 29A near Section 72. ca. May 2023
