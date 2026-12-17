@@ -5,6 +5,7 @@ hide:
   - navigation  
 tags:
   - Paddington
+  - Skew Street
 ---
 
 # William Jackson Sparkes
@@ -26,7 +27,8 @@ tags:
 
 <small>*William Jackson Sparkes and Elizabeth Bowers' footstone discovered in Toowong Cemetery Archaeological Digs in 2023.*</small>
 
-- Erected: North Brisbane Burial Grounds, Episcopalian section. After 7 January 1851 
+- Erected: Skew Street Cemetery, After 7 January 1851 
+- Moved to: North Brisbane Burial Grounds, Episcopalian section
 - Moved to: North Brisbane Burial Grounds, Reserved Area. ca. 1914. Recorded as W. J. Sparkes
 - Demolished and disposed of in: Toowong Cemetery, Portion 29A. ca. 1930
 - Discovered: Toowong Cemetery, Portion 29A near Section 72. ca. May 2023
