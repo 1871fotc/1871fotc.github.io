@@ -5,6 +5,7 @@ hide:
   - navigation 
 tags:
   - Paddington
+  - Skew Street
 ---
 
 # Sarah Williams
@@ -19,7 +20,8 @@ tags:
 
 *Fragments of Sarah William's headstone discovered in a Toowong Cemetery Archaeological Dig in 2023.*
 
-- Erected: North Brisbane Burial Grounds, Episcopalian section. After 7 April 1849 
+- Erected: Skew Street Cemetery, After 7 April 1849 
+- Moved to: North Brisbane Burial Grounds, Episcopalian section
 - Moved to: North Brisbane Burial Grounds, Reserved Area. ca. 1914. Recorded as Sarah Williams
 - Demolished and disposed of in: Toowong Cemetery, Portion 29A. ca. 1930
 - Discovered: Toowong Cemetery, Portion 29A near Section 72. ca. May 2023
