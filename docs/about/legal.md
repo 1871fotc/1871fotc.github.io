@@ -104,7 +104,7 @@ You can change your cookie settings at any time.
 
 <!-- links --> 
 
-[history]: ../history.md
+[history]: ../research/history.md
 [site]: ../index.md
 [CC-BY]: https://creativecommons.org/licenses/by/4.0/
 [new-issue]: https://github.com/1871fotc/1871fotc.github.io/issues/new/choose
