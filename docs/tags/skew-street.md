@@ -1,3 +1,7 @@
+---
+hide:
+  - toc
+---
 
 # People originally buried in Skew Street Cemetery
 
