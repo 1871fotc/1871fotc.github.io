@@ -184,32 +184,30 @@ Note the now demolished Nursery, Dam, Bridge, and Portion 10 Shelter Shed.
 </figure>
 -->
 
-<!-- not digitised 
+ 
 ## Portion 20 map, ca. 1909
 
 <figure markdown>
 ![Brisbane General Cemetery - Portion 20, ca. 1909](../assets/historic-maps/portion-20-1909.jpg){ width="70%" } 
-  <figcaption markdown>[Brisbane General Cemetery - Portion 20](https://www.archivessearch.qld.gov.au/items/ITM1624117), ca. 1909 — Queensland State Archives, Item ID ITM1624117. [Download a high resolution version](../assets/historic-maps/portion-20-1909-hi-res.pdf)</figcaption>
+  <figcaption markdown>[Brisbane General Cemetery - Portion 20](https://www.archivessearch.qld.gov.au/items/ITM1624117), ca. 1909 — Queensland State Archives, Item ID ITM1624117. <!-- [Download a high resolution version](../assets/historic-maps/portion-20-1909-hi-res.pdf) --> </figcaption>
 </figure>
--->
 
-<!-- not digitised 
+
 ## Portion 21 map, 1930
 
 <figure markdown>
 ![Brisbane General Cemetery - Portion 21, 1930](../assets/historic-maps/portion-21-1930.jpg){ width="70%" } 
-  <figcaption markdown>[Brisbane General Cemetery - Portion 21](https://www.archivessearch.qld.gov.au/items/ITM1624118), 5 November 1930 — QQueensland State Archives, Item ID ITM1624118. [Download a high resolution version](../assets/historic-maps/portion-21-1930-hi-res.jpeg)</figcaption>
+  <figcaption markdown>[Brisbane General Cemetery - Portion 21](https://www.archivessearch.qld.gov.au/items/ITM1624118), 5 November 1930 — Queensland State Archives, Item ID ITM1624118. <!-- [Download a high resolution version](../assets/historic-maps/portion-21-1930-hi-res.jpeg) --> </figcaption>
 </figure>
--->
 
-<!-- not digitised 
+
 ## Portion 22 map, ca. 1909
 
 <figure markdown>
-![Brisbane General Cemetery - Portion 22, ca. 1909](../assets/historic-maps/portion-#-19##.jpg){ width="70%" } 
-  <figcaption markdown>[Brisbane General Cemetery - Portion 22](https://www.archivessearch.qld.gov.au/items/ITM1432150), ca. 1909 — Queensland State Archives, Item ID ITM1432150. [Download a high resolution version](../assets/historic-maps/portion-22-1909-hi-res.jpeg)</figcaption>
+![Brisbane General Cemetery - Portion 22, ca. 1909](../assets/historic-maps/portion-22-1909.jpg){ width="70%" } 
+  <figcaption markdown>[Brisbane General Cemetery - Portion 22](https://www.archivessearch.qld.gov.au/items/ITM1432150), ca. 1909 — Queensland State Archives, Item ID ITM1432150. <!--  [Download a high resolution version](../assets/historic-maps/portion-22-1909-hi-res.jpeg) --> </figcaption>
 </figure>
--->
+
 
 <!-- Portion 23 not archived --> 
 
@@ -222,23 +220,22 @@ Note the now demolished Nursery, Dam, Bridge, and Portion 10 Shelter Shed.
 
 <!-- Portion 25, 26, 27 not archived --> 
 
-<!-- not digitised 
+
 ## Portion 28 map, ca. 1909
 
 <figure markdown>
 ![Brisbane General Cemetery - Portion 28](../assets/historic-maps/portion-28-1909.jpg){ width="70%" } 
-  <figcaption markdown>[Brisbane General Cemetery - Portion 28](https://www.archivessearch.qld.gov.au/items/ITM1624119), ca. 1909 — Queensland State Archives, Item ID ITM1624119. [Download a high resolution version](../assets/historic-maps/portion-28-1909-hi-res.jpeg)</figcaption>
+  <figcaption markdown>[Brisbane General Cemetery - Portion 28](https://www.archivessearch.qld.gov.au/items/ITM1624119), ca. 1909 — Queensland State Archives, Item ID ITM1624119. <!-- [Download a high resolution version](../assets/historic-maps/portion-28-1909-hi-res.jpeg) --> </figcaption>
 </figure>
--->
 
-<!-- not digitised 
+
 ## Portion 29 map, ca. 1909
 
 <figure markdown>
 ![Brisbane General Cemetery - Portion 29](../assets/historic-maps/portion-29-1909.jpg){ width="70%" } 
-  <figcaption markdown>[Brisbane General Cemetery - Portion 29](https://www.archivessearch.qld.gov.au/items/ITM1624120), ca. 1909 — Queensland State Archives, Item ID ITM1624120. [Download a high resolution version](../assets/historic-maps/portion-29-1909-hi-res.jpeg)</figcaption>
+  <figcaption markdown>[Brisbane General Cemetery - Portion 29](https://www.archivessearch.qld.gov.au/items/ITM1624120), ca. 1909 — Queensland State Archives, Item ID ITM1624120. <!-- [Download a high resolution version](../assets/historic-maps/portion-29-1909-hi-res.jpeg) --> </figcaption>
 </figure>
--->
+
 
 <!-- Portion 29a not archived --> 
 
