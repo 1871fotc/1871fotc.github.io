@@ -20,7 +20,7 @@ Mayors, soldiers, politicians all fell victim to the clearance. At Toowong Cemet
 
 The table below lists the headstones listed in an "Unsightly/Dangerous Grave report". 
 
-Friends of Toowong Cemetery have counted 1039 grave sites that were marked for removal. There are 725 rows in the table below as some grave reports were lost.
+Friends of Toowong Cemetery have counted 1039 grave sites that were marked for removal. There are 753 rows in the table below as some grave reports were lost.
 
 <!--  
 Search the table below to find who you're looking for. 
