@@ -63,6 +63,4 @@ Search the table below to find who you're looking for.
     - People are mentioned in the headstone inscription but may not be buried in Toowong Cemetery. 
     - People are buried in the grave but may not be mentioned in the headstone inscription.
 
-
-
 --8<-- "snippets/demolished-toowong-headstones.html"
