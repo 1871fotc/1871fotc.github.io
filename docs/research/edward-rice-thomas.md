@@ -40,7 +40,8 @@ tags:
 > who departed this life <br>
 > on the 31^st^ July A.D. 1853 <br>
 > ÆTATIS 32 years  <br>
-> … <br>
+> … ed in the Christian <br>
+> … 
 
 ### Learn more 
 
@@ -63,7 +64,7 @@ Father's death Family Notices (1862, April 22). Launceston Examiner (Tas. : 1842
 
 - [BY GONE BRISBANE. (1908, February 2). Truth (Brisbane, Qld. : 1900 - 1954), p. 10.](https://trove.nla.gov.au/newspaper/article/206483632?searchTerm=thomas#)
 
-> One of the earliest graves is that of Edward Roe Thomas, fourth son of Jocelyn Thomas. Esq., of Van Diemen's Land, who died a July 31, 1853, aged 32. The stone assures us that “he died in the Christian faith, a firm believer in his Saviour” His father was careful to have the “Esquire" on the tombstone. 
+> One of the earliest graves is that of Edward Roe Thomas, fourth son of Jocelyn Thomas. Esq., of Van Diemen's Land, who died a July 31, 1853, aged 32. The stone assures us that “*he died in the Christian faith, a firm believer in his Saviour*” His father was careful to have the “*Esquire*" on the tombstone. 
 
 
 - [Jocelyn Henry Connor Thomas (1780–1862)](https://adb.anu.edu.au/biography/thomas-jocelyn-henry-connor-2726) - Australian Dictionary of Biography
