@@ -48,12 +48,12 @@ hide:
 
 - [Queensland. Police Department. (1864). Queensland Police Gazette v. 10, no. 6, 4 June 1873](https://onesearch.slq.qld.gov.au/permalink/61SLQ_INST/60a0pp/alma99183990780502061), p. 7. State Library of Queensland.
 
-<table style="width:100%">
+<table>
   <tr>
     <th rowspan="2">Name of Deceased</th>
     <th rowspan="2">Profession or Calling </th>
-    <th rowspan="2">Age </th>
-    <th rowspan="3">Stature </th>
+    <th colspan="2">Age </th>
+    <th colspan="3">Stature </th>
     <th colspan="2">Colour of  </th>
     <th rowspan="2">Clothing and other means of Identification </th>    
     <th rowspan="2">Date of Death </th>
