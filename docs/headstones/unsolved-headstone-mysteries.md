@@ -23,7 +23,7 @@ Click a picture below to see what we know about a headstone fragment and see if 
 [![](../../assets/dig-finds/james-yyyy-12-07-headstone.jpg "Try solve this mystery"){ width="50%" class="full-width" loading=lazy }](../research/james-yyyy-12-07/)
 [![](../../assets/dig-finds/j-s-1874-headstone.jpg "Try solve this mystery"){ width="28.5%" class="full-width" loading=lazy }](../research/j-s-1874/)
 
-[![](../../assets/dig-finds/1873-04-28-headstone-2023.jpg "Try solve this mystery"){ width="29%" class="full-width" loading=lazy }](../research/1873-04-28/)
+[![](../../assets/dig-finds/1873-04-28-headstone-2023.jpg){ width="29%" class="full-width" loading=lazy }](../research/thomas-paine-yeowell/)
 
 <!-- 
 
