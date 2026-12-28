@@ -48,6 +48,57 @@ hide:
 
 - [Queensland. Police Department. (1864). Queensland Police Gazette v. 10, no. 6, 4 June 1873](https://onesearch.slq.qld.gov.au/permalink/61SLQ_INST/60a0pp/alma99183990780502061), p. 7. State Library of Queensland.
 
+<table style="width:100%">
+  <tr>
+    <th rowspan="2">Name of Deceased</th>
+    <th rowspan="2">Profession or Calling </th>
+    <th rowspan="2">Age </th>
+    <th rowspan="3">Stature </th>
+    <th colspan="2">Colour of  </th>
+    <th rowspan="2">Clothing and other means of Identification </th>    
+    <th rowspan="2">Date of Death </th>
+    <th rowspan="2">Place of Death </th>
+    <th rowspan="2">Supposed cause of Death </th>
+    <th rowspan="2">Persons last seen in the company of Deceased </th>
+    <th rowspan="2">Remarks </th>
+  </tr>
+  <tr>
+    <th></th>
+    <th></th>
+    <th></th>
+    <th>yrs</th>
+    <th>mhs</th>
+    <th>ft</th>
+    <th>in</th>
+    <th>make</th>
+    <th>Hair</th>
+    <th>Eyes</th>
+    <th></th>
+    <th></th>
+    <th></th>
+    <th></th>
+    <th></th>
+    <th></th>
+    <th></th>
+  </tr>
+  <tr>
+    <td>Thomas Paine Yeowell</td>
+    <td>Coachman</td>
+    <td>40</td>
+    <td></td>
+    <td>5</td>
+    <td>8</td>
+    <td></td>
+    <td>Brown</td>
+    <td></td>
+    <td></td>
+    <td>28 April</td>
+    <td>Brisbane</td>
+    <td>Aneurism of the aorta</td>
+    <td></td>
+    <td>Nil</td>
+  </tr>
+</table>
 
 - [Queensland Times, Ipswich Herald and General Advertiser (Qld. : 1861 - 1908), Thursday 11 September 1873, page 2](https://trove.nla.gov.au/newspaper/article/122561883?searchTerm=%22Yeowell%22#)
 
