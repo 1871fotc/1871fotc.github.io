@@ -63,23 +63,23 @@ hide:
     <th rowspan="2">Remarks </th>
   </tr>
   <tr>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th>yrs</th>
-    <th>mhs</th>
-    <th>ft</th>
-    <th>in</th>
-    <th>make</th>
-    <th>Hair</th>
-    <th>Eyes</th>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th></th>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>yrs</td>
+    <td>mhs</td>
+    <td>ft</td>
+    <td>in</td>
+    <td>make</td>
+    <td>Hair</td>
+    <td>Eyes</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
   </tr>
   <tr>
     <td>Thomas Paine Yeowell</td>
