@@ -65,7 +65,6 @@ hide:
   <tr>
     <td></td>
     <td></td>
-    <td></td>
     <td>yrs</td>
     <td>mhs</td>
     <td>ft</td>
@@ -73,7 +72,6 @@ hide:
     <td>make</td>
     <td>Hair</td>
     <td>Eyes</td>
-    <td></td>
     <td></td>
     <td></td>
     <td></td>
