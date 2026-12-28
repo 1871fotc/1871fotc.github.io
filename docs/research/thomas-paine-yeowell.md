@@ -30,6 +30,10 @@ hide:
 
 ### Learn more 
 
+- [Classified Advertising (1872, December 17). The Brisbane Courier (Qld. : 1864 - 1933), p. 1.](https://nla.gov.au/nla.news-article1304128)
+
+> £1 REWARD.—STRAYED, from George-street, a BAY HORSE, black points, branded McC over NB conjoined on near shoul-der. Above reward on return of the horse to THOMAS YEOWELL, City Arms Hotel, George-street. 6723
+
 - [Death Record - Queensland Government](https://www.familyhistory.bdm.qld.gov.au/details/61759aebd6b92f0f2fdf3203c2f32d0ee91bfd9b4955d9ff4ae376e1ea5f198b) 
 
 > Death registration: Thomas Paine Yeowell <br>
@@ -40,6 +44,19 @@ hide:
 
 - [Current News. (1873, May 3). The Queenslander (Brisbane, Qld. : 1866 - 1939), p. 2.](https://trove.nla.gov.au/newspaper/article/27275753?searchTerm=Thomas%20Yeowell#)
 
-> A man named Thomas Yeowell, coachman in the employ of Mr. A. B. Buchanan, M.L.A., was found dead on the morning of April 28, in the room he occupied at the residence of his employer, Harris terrace, George-street. The deceased, who was a robust looking man, had arrived from Ipswich the previous afternoon, apparently in his usual health, and had made no complaints of illness. He retired to his bedroom at an early hour, and nothing more was seen of him that night. The attention of Mr. E. B. Drury, who lives in the neighborhood, was attracted during the morning by seeing the deceased, through the open door of his room, occupying a stooping position for a considerable time without moving, and suspecting that something was wrong, he obtained assistance and entered the apartment. It was then discovered that the unfortunate man was dead, and that death must have occurred while he was in the act of unlacing his boots the previous night, preparatory to his going to bed. Yeowell had only been about twelve months a resident of the colony, and was for a short time engaged as a cabdriver previous to his entering the service of Mr. Buchanan. He was reputed a sober, steady man. It is stated that his wife and daughter are now on their way from England to this colony. A post-mortem examination was held in the evening on the body of the deceased by Dr. Hancock, who found death had been caused by the bursting of the main artery leading from the lungs, which, from its appearance, must have been in a diseased condition. 
+> A man named Thomas Yeowell, coachman in the employ of Mr. A. B. Buchanan, M.L.A., was found dead on the morning of April 28, in the room he occupied at the residence of his employer, Harris terrace, George-street. The deceased, who was a robust looking man, had arrived from Ipswich the previous afternoon, apparently in his usual health, and had made no complaints of illness. He retired to his bedroom at an early hour, and nothing more was seen of him that night. The attention of Mr. E. B. Drury, who lives in the neighborhood, was attracted during the morning by seeing the deceased, through the open door of his room, occupying a stooping position for a considerable time without moving, and suspecting that something was wrong, he obtained assistance and entered the apartment. It was then discovered that the unfortunate man was dead, and that death must have occurred while he was in the act of unlacing his boots the previous night, preparatory to his going to bed. Yeowell had only been about twelve months a resident of the colony, and was for a short time engaged as a cabdriver previous to his entering the service of Mr. Buchanan. He was reputed a sober, steady man. It is stated that his wife and daughter are now on their way from England to this colony. A post-mortem examination was held in the evening on the body of the deceased by Dr. Hancock, who found death had been caused by the bursting of the main artery leading from the lungs, which, from its appearance, must have been in a diseased condition.
+
+- [Queensland. Police Department. (1864). Queensland Police Gazette v. 10, no. 6, 4 June 1873](https://onesearch.slq.qld.gov.au/permalink/61SLQ_INST/60a0pp/alma99183990780502061), p. 7. State Library of Queensland.
+
+
+- [Queensland Times, Ipswich Herald and General Advertiser (Qld. : 1861 - 1908), Thursday 11 September 1873, page 2](https://trove.nla.gov.au/newspaper/article/122561883?searchTerm=%22Yeowell%22#)
+
+> SHIPPING INTELLIGENCE. ARRIVALS. <br>
+> September 8.-Martaban, barque 81 tons, Captain Cook, from London. Passengers-saloon:,Lev. O. H and Mrs. Bobinson, two children, and servant Mr, r.. Gray. Second cabin: Mr. and Mrs. Neish and three children, Miss Dykes, Mrs. Yeowell aud daughter, Mr, Mrs., and Miss Corkling, Mr. Corkling. 
+
+- [Family Notices (1879, May 6). The Telegraph (Brisbane, Qld. : 1872 - 1947), p. 2.](https://nla.gov.au/nla.news-article169504111)
+
+> MARRIAGE. <br>
+> BEGG—YEOWELL.— On the 30th April, at All Saints Church, Brisbane, by the Rev. C. Gerard Robinson, M. A., William, eldest son of Wm. Begg, Esq., Scotland, to Elizabeth Mary, only daughter of the late Thomas Paine Yeowell, Esq., of London, England.
 
 --8<-- "snippets/add-to-this-story.md"
