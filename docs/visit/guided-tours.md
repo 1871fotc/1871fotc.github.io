@@ -1,5 +1,5 @@
 ---
-description: Friends of Toowong Cemetery run 11 different guided tours each year
+description: Friends of Toowong Cemetery run 10 different guided tours each year
 search:
   boost: 3
 ---
@@ -10,13 +10,11 @@ search:
 
 ## Guided Tours
 
-**Friends of Toowong Cemetery run 11 different guided walking tours each year.**
+**Friends of Toowong Cemetery run 10 different guided walking tours each year.**
 
 ![Pat Hill's headstone][image11]{ width="32%" } ![Harry Potter's headstone][image9]{ width="32%" } ![Cherub headstone][image8]{ width="32%" }
 
 **Guided tours are free** but **[:fontawesome-solid-piggy-bank: donations](../donate.md)** are appreciated to help us continue our work.
-
-Tours are on the **first Sunday of each month** (February to December) from **10:30am to 12:00**. 
 
 There's no need to book, just meet under the flagpole in Canon Garland Place at the Toowong Cemetery. Parking is available inside the cemetery.
 
@@ -26,7 +24,7 @@ There's no need to book, just meet under the flagpole in Canon Garland Place at 
 
 ## Upcoming Guided Tours
 
-Our next tour is on **Sunday 7 February 2027**, and is titled **'Across the Ditch - Aotearoa'**.
+Our next tour is on **Sunday 7 February 2027** from **10:30am to 12:00**, and is titled **'Across the Ditch - Aotearoa'**. 
 
 The tour is limited to 20 people. 
 
@@ -34,6 +32,8 @@ The tour is limited to 20 people.
 
     Wear enclosed shoes, a hat and sunscreen or bring an umbrella, and don't forget a bottle of water. 
     Some tours include steep hills and a walking stick or walking poles may be helpful.
+
+[See the full list of planned Guided Tours](../get-involved/).
 
 ## Directions to Toowong Cemetery
 
