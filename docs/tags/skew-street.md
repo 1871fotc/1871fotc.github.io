@@ -17,7 +17,7 @@ Below is a list of people whose stories are published on this website and who we
 
 <!-- material/tags { include: [Skew Street] } -->
 
-![First Brisbane Burial Ground view South from Eagle Terrace (2010). Heritage branch staff, CC BY 3.0, via Wikimedia Commons](../assets/first-brisbane-burial-ground-view-south-from-eagle-terrace-2010.jpg){ width="40%" class="full-width" } ![Plaque for the First Brisbane Burial Ground, 2009. Kerry Raymond, CC BY 4.0, via Wikimedia Commons](../assets/plaque-for-the-first-brisbane-burial-ground-2009.jpg){ width="40%" class="full-width" } 
+![First Brisbane Burial Ground view South from Eagle Terrace (2010). Heritage branch staff, CC BY 3.0, via Wikimedia Commons](../assets/first-brisbane-burial-ground-view-south-from-eagle-terrace-2010.jpg){ width="55%" class="full-width" } ![Plaque for the First Brisbane Burial Ground, 2009. Kerry Raymond, CC BY 4.0, via Wikimedia Commons](../assets/plaque-for-the-first-brisbane-burial-ground-2009.jpg){ width="40%" class="full-width" } 
 
-*<small>Heritage branch staff, CC BY 3.0, via Wikimedia Commons</small>* <br>
-*<small>Kerry Raymond, CC BY 4.0, via Wikimedia Commons</small>* 
+*<small>[Heritage branch staff](https://environment.ehp.qld.gov.au/heritage-register/detail/?id=645609#!lightbox-uid-0), CC BY 3.0, via Wikimedia Commons</small>* <br>
+*<small>[Kerry Raymond](https://commons.wikimedia.org/wiki/File:Plaque_for_the_First_Brisbane_Burial_Ground,_2009.jpg), CC BY 4.0, via Wikimedia Commons</small>* 
