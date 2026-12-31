@@ -218,8 +218,6 @@ nav:
     - Queensland's Oldest Headstones: headstones/queenslands-oldest-headstones.md
     - Symbolism Display: visit/symbolism-display.md
   - Find a Grave: find-a-grave.md
-#    - Find a Grave: index.md
-#   - Get help cleaning graves: find-a-grave/cleaning.md
   - Explore Stories:
     - Explore Stories: stories/index.md
 # Publications
@@ -278,7 +276,8 @@ nav:
     - Taken before their time: stories/taken-before-their-time.md  
     - Children: stories/children.md 
     - Mothers: stories/mothers.md
-# Stories by Portion
+# Cemetery-based stories
+    - Temporary Residence: stories/temporary-residence.md
     - Portion 5 - part 1: stories/portion5-part1.md
     - Portion 5 - part 2: stories/portion5-part2.md
     - Portion 6 and 24: stories/portion6-and-24.md
@@ -288,8 +287,7 @@ nav:
 #    - The Federation Walk: walks/federation-walk.md
 #    - Dr. Lilian Cooper Walk: walks/lilian-cooper-walk.md 
 #    - The Jewish Walk: walks/jewish-walk.md 
-#    - Mount Blackall Walk: walks/mount-blackall-walk.md
-#  - Guided Tours: guided-tours.md  
+#    - Mount Blackall Walk: walks/mount-blackall-walk.md 
   - Discover Headstones: 
     - Discover Headstones: headstones/index.md  
     - Headstone Symbols: headstones/symbols.md
@@ -305,11 +303,9 @@ nav:
 #    - At Risk Headstones: headstones/at-risk-headstones.md   
 #    - Conserving Headstones: headstones/conserving-headstones.md
 #    - Restored Headstones: headstones/restored-headstones.md
-#    - Celebrity Headstones: headstones/celebrities.md
   - Research History:
     - Research History: research/index.md
     - Toowong Cemetery History: research/history.md
-#    - Find a Grave: research/find-a-grave.md
     - Find a Story: research/find-a-story.md
     - Burial Registers: research/burial-register.md
 #    - Paddington Cemetery: research/paddington-cemetery.md
@@ -326,9 +322,5 @@ nav:
   - About Us: 
     - About Us: about/index.md
     - Publications: about/publications.md
-#    - Extraordinary Stories of Ordinary People: about/extraordinary-stories.md
-#    - 140th Anniversary Commemoration: about/140-commemoration.md
-#    - Federation Pavilion: about/federation-pavilion.md
     - Information Signs: about/information-signs.md
     - Legal: about/legal.md
-#  - Contact Us: contact.md
