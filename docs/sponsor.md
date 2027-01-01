@@ -89,6 +89,15 @@ Different sponsorship packages are available:
 
 ## Why sponsor
 
+By becoming a sponsor, your organisation will:
+
+- Demonstrate a commitment to Australian military remembrance
+- Support the preservation of Queensland's history and heritage
+- Contribute to an important community education initiative
+- Help families discover and preserve the stories of their ancestors
+- Associate your organisation with a lasting public heritage project
+
+This is an opportunity to make a contribution that will continue to benefit the community for generations.
 
 
 
