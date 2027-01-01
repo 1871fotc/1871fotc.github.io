@@ -1,6 +1,6 @@
 ---
 title: Sponsor the Toowong Cemetery Remembrance Pavilion
-description: How to support the construction of the Toowong Cemetery Remembrance Pavilion and Honour Board project
+description: How to support the construction of the Toowong Cemetery Remembrance Pavilion and Honour Board
 search:
   exclude: true
 ---
@@ -44,7 +44,7 @@ Different sponsorship packages are available:
     - Invitation to attend, speak and be acknowledge at the official opening ceremony
     - Presentation of a framed certificate of recognition at the official opening ceremony
 
--   :fontawesome-regular-star: :fontawesome-regular-star: :fontawesome-regular-star:{ .lg .middle } &nbsp; **Gold Sponsor**
+-   :fontawesome-regular-star:{ .lg .middle } :fontawesome-regular-star:{ .lg .middle } :fontawesome-regular-star:{ .lg .middle } &nbsp; **Gold Sponsor**
   
     ---
 
@@ -54,7 +54,7 @@ Different sponsorship packages are available:
     - Invitation to attend the official opening ceremony
     - Framed certificate of recognition
 
--   :fontawesome-regular-star: :fontawesome-regular-star:{ .lg .middle } &nbsp; **Silver Sponsor**
+-   :fontawesome-regular-star:{ .lg .middle } :fontawesome-regular-star:{ .lg .middle } &nbsp; **Silver Sponsor**
   
     ---
 
@@ -75,7 +75,7 @@ Different sponsorship packages are available:
     - Certificate of recognition
 
  
--   :fontawesome-regular-thumbs-up:{ .lg .middle } &nbsp; **Remembrance Pavilion Supporter**
+-   :flower-poppy:{ .lg .middle } &nbsp; **Remembrance Pavilion Supporter**
 
     ---
 
