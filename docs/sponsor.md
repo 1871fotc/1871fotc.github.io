@@ -92,9 +92,11 @@ Different sponsorship packages are available:
 
 The images below are from Petrie Architects and show the Remembrance Pavilion and Honour Board screens. The design blends in with the existing heritage-listed buildings and captures views to the Sword of Sacrifice and to soldier's graves in Portion 10.
 
-![Interactive Honour Boards in the Toowong Cemetery Remembrance Pavilion - Concept by Petrie Architects](../assets/remembrance-pavilion/toowong-cemetery-remembrance-pavilion-concept-2.jpg){ width="48%" class="full-width" } ![Interactive Honour Boards in the Toowong Cemetery Remembrance Pavilion - Concept by Petrie Architects](../assets/remembrance-pavilion/toowong-cemetery-remembrance-pavilion-concept-4.jpg){ width="48%" class="full-width" } 
+![Approaching the Toowong Cemetery Remembrance Pavilion - Concept by Petrie Architects](../assets/remembrance-pavilion/toowong-cemetery-remembrance-pavilion-concept-7.jpg){ width="48%" class="full-width" } ![View though the Toowong Cemetery Remembrance Pavilion to the Sword of Sacrifice - Concept by Petrie Architects](../assets/remembrance-pavilion/toowong-cemetery-remembrance-pavilion-concept-2.jpg){ width="48%" class="full-width" } 
 
-![Interactive Honour Boards in the Toowong Cemetery Remembrance Pavilion - Concept by Petrie Architects](../assets/remembrance-pavilion/toowong-cemetery-remembrance-pavilion-concept-5.jpg){ width="48%" class="full-width" } ![Interactive Honour Boards in the Toowong Cemetery Remembrance Pavilion - Concept by Petrie Architects](../assets/remembrance-pavilion/toowong-cemetery-remembrance-pavilion-concept-6.jpg){ width="48%" class="full-width" } 
+![A path connects the Toowong Cemetery Remembrance Pavilion to the Flag-pole and Stone of Remembrance - Concept by Petrie Architects](../assets/remembrance-pavilion/toowong-cemetery-remembrance-pavilion-concept-4.jpg){ width="48%" class="full-width" } ![Lighting supports dawn services - Concept by Petrie Architects](../assets/remembrance-pavilion/toowong-cemetery-remembrance-pavilion-concept-5.jpg){ width="48%" class="full-width" } 
+
+![The Toowong Cemetery Remembrance Pavilion offers a place to rest, discover and reflect- Concept by Petrie Architects](../assets/remembrance-pavilion/toowong-cemetery-remembrance-pavilion-concept-6.jpg){ width="48%" class="full-width" } 
 
 ## How to sponsor
 
