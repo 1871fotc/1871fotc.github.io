@@ -33,18 +33,18 @@ Different sponsorship packages are available:
 <div class="grid cards" markdown>  
 
 
--   :lucide-gem: { .lg .middle } &nbsp; **Diamond Sponsor** 
+-   :lucide-gem:{ .lg .middle } &nbsp; **Diamond Sponsor** 
 
     ---
 
     - Contribution: $25,000
-    - Recognition as a Diamond Sponsor on a plaque in the Remembrance Pavilion
-    - Prominent acknowledgement in all project's marketing material
+    - Prominent recognition as a Diamond Sponsor on a plaque in the Remembrance Pavilion
+    - Acknowledgement in all project's marketing material
     - Recognition on the Friends of Toowong Cemetery website and social media channels
     - Invitation to attend, speak and be acknowledge at the official opening ceremony
     - Presentation of a framed certificate of recognition at the official opening ceremony
 
--   :fontawesome-regular-star: :fontawesome-regular-star: :fontawesome-regular-star: { .lg .middle } &nbsp; **Gold Sponsor**
+-   :fontawesome-regular-star: :fontawesome-regular-star: :fontawesome-regular-star:{ .lg .middle } &nbsp; **Gold Sponsor**
   
     ---
 
@@ -54,7 +54,7 @@ Different sponsorship packages are available:
     - Invitation to attend the official opening ceremony
     - Framed certificate of recognition
 
--   :fontawesome-regular-star: :fontawesome-regular-star: { .lg .middle } &nbsp; **Silver Sponsor**
+-   :fontawesome-regular-star: :fontawesome-regular-star:{ .lg .middle } &nbsp; **Silver Sponsor**
   
     ---
 
@@ -65,7 +65,7 @@ Different sponsorship packages are available:
     - Certificate of recognition
     
  
--   :fontawesome-regular-star: { .lg .middle } &nbsp; **Bronze Sponsor**
+-   :fontawesome-regular-star:{ .lg .middle } &nbsp; **Bronze Sponsor**
 
     ---
 
@@ -73,6 +73,15 @@ Different sponsorship packages are available:
     - Recognition on the Friends of Toowong Cemetery website
     - Invitation to attend the official opening ceremony
     - Certificate of recognition
+
+ 
+-   :fontawesome-regular-thumbs-up:{ .lg .middle } &nbsp; **Remembrance Pavilion Supporter**
+
+    ---
+
+    - Contribution: $100 - $999
+    - Recognition on the Friends of Toowong Cemetery website
+    - Invitation to attend the official opening ceremony
 
 </div>
 
