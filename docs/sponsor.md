@@ -1,0 +1,129 @@
+---
+title: Sponsor the Toowong Cemetery Remembrance Pavilion
+description: How to support the construction of the Toowong Cemetery Remembrance Pavilion and Honour Board project
+search:
+  exclude: true
+---
+
+--8<-- "snippets/hide-nav.html"
+
+# Sponsor the Toowong Cemetery Remembrance Pavilion and Honour Board 
+
+## What is the project about?
+
+We're raising funds for an Honour Board and Remembrance Pavilion in Toowong Cemetery to recognise the thousands of people who served their country in war, and who are now buried or remembered in Toowong Cemetery. Many of these men and women do not have a headstone or plaque to commemorate their service.
+
+**[Petrie Architects](https://www.petriearchitects.com.au)** and **[Saunders Havill](https://www.saundershavill.com)** surveying have generously donated their services to develop concept plans for the Remembrance Pavilion. 
+We are applying for the federal **[Saluting Their Service](https://www.dva.gov.au/about-us/grants-and-bursaries/community-grants-hub/saluting-their-service-commemorative-grants-program)** grant to partially fund construction.
+
+![Toowong Cemetery Remembrance Pavilion - Concept by Petrie Architects](../assets/remembrance-pavilion/toowong-cemetery-remembrance-pavilion-concept-1.jpg){ width="96%" class="full-width" } 
+
+We have received **[Stronger Communities](https://www.elizabethwatsonbrown.com/grants)** grant from our federal member, **[Elizabeth Watson-Brown](https://www.elizabethwatsonbrown.com)**, to verify our research on the 3500+ people who will be commemorated on the Honour Board.
+Two interactive screens will display the names of people who served and share their stories. Visitors can scan a QR code to save a person’s story and get directions to their gravesite.
+
+![Interactive Honour Boards in the Toowong Cemetery Remembrance Pavilion - Concept by Petrie Architects](../assets/remembrance-pavilion/toowong-cemetery-remembrance-pavilion-concept-3.jpg){ width="96%" class="full-width" } 
+
+We're seeking the necessary approvals and hope to start construction in 2027. But we’re $100,000 short. 
+
+**Can you help build the Toowong Cemetery Remembrance Pavilion and Honour Board?**
+
+Different sponsorship packages are available:
+
+<div class="grid cards" markdown>  
+
+
+-   :lucide-gem:{ .lg .middle } &nbsp; **Diamond Sponsor** 
+
+    ---
+
+    - Contribution: $25,000
+    - Recognition as a Diamond Sponsor on a plaque in the Remembrance Pavilion
+    - Prominent acknowledgement in all project's marketing material
+    - Recognition on the Friends of Toowong Cemetery website and social media channels
+    - Invitation to attend, speak and be acknowledge at the official opening ceremony
+    - Presentation of a framed certificate of recognition at the official opening ceremony
+
+-   :fontawesome-regular-star::fontawesome-regular-star::fontawesome-regular-star:{ .lg .middle } &nbsp; **Gold Sponsor**
+  
+    ---
+
+    - Contribution: $10,000
+    - Recognition as a Gold Sponsor on a plaque in the Remembrance Pavilion
+    - Recognition on the Friends of Toowong Cemetery website and social media channels
+    - Invitation to attend the official opening ceremony
+    - Framed certificate of recognition
+
+-   :fontawesome-regular-star::fontawesome-regular-star:{ .lg .middle } &nbsp; **Silver Sponsor**
+  
+    ---
+
+    - Contribution: $5,000
+    - Recognition as a Silver Sponsor on a plaque in the Remembrance Pavilion
+    - Recognition on the Friends of Toowong Cemetery website
+    - Invitation to attend the official opening ceremony
+    - Certificate of recognition
+    
+ 
+-   :fontawesome-regular-star:{ .lg .middle } &nbsp; **Bronze Sponsor**
+
+    ---
+
+    - Contribution: $1,000
+    - Recognition on the Friends of Toowong Cemetery website
+    - Invitation to attend the official opening ceremony
+    - Certificate of recognition
+
+</div>
+
+
+## Why sponsor
+
+## How to sponsor
+
+Add your contact details if you want your sponsorship returned if the project is unable to proceed.
+
+<div class="grid cards" markdown>  
+
+
+-   :simple-square:{ .lg .middle } &nbsp; **Donate using Square**
+  
+    ---
+
+    **[Donate using Apple Pay, Google Pay or Credit Card](https://square.link/u/BZsUb6ck)**
+    
+    ![Scan to donate using Square](../assets/donation-link-qr-code.png)
+
+
+-   :fontawesome-solid-piggy-bank:{ .lg .middle } &nbsp; **Donate using Direct Debit**
+  
+    ---
+
+    **Transfer your donation directly into our bank account**:
+    
+    - Branch: NAB Brisbane
+    - BSB: 084034
+    - Account Number: 522327844
+    - Reference: *your name*
+
+
+## Need to know more?
+
+### What if the project can't proceed?
+
+If the project can't proceed, sponsorships will be refunded if contact details have been provided.
+
+### Are sponsorships tax deductible?
+
+Sorry: Donations and sponsorships are not tax deductible.
+
+### Can I help in a different way?
+
+[Email us](mailto:president@fotc.au?subject=I'd%20like%20to%20help20the%20Toowong%20Cemetery%Honour%20Board%20project) if you'd like to help in different ways such as donating goods or services.
+
+### I've got a different question
+
+[Email us for more information &nbsp; :fontawesome-solid-paper-plane:](mailto:president@fotc.au?subject=I'd%20like%20to%20know%20more%20about%20the%20Toowong%20Cemetery%Honour%20Board%20project){ .md-button .md-button--primary }
+
+
+
+
