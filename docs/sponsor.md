@@ -75,7 +75,7 @@ Different sponsorship packages are available:
     - Certificate of recognition
 
  
--   :flower-poppy:{ .lg .middle } &nbsp; **Remembrance Pavilion Supporter**
+-   :custom-flower-poppy:{ .lg .middle } &nbsp; **Remembrance Pavilion Supporter**
 
     ---
 
@@ -88,7 +88,13 @@ Different sponsorship packages are available:
 
 ## Why sponsor
 
+## Concept Plans
 
+The images below are from Petrie Architects and show the Remembrance Pavilion and Honour Board screens. The design blends in with the existing heritage-listed buildings and captures views to the Sword of Sacrifice and to soldier's graves in Portion 10.
+
+![Interactive Honour Boards in the Toowong Cemetery Remembrance Pavilion - Concept by Petrie Architects](../assets/remembrance-pavilion/toowong-cemetery-remembrance-pavilion-concept-2.jpg){ width="48%" class="full-width" } ![Interactive Honour Boards in the Toowong Cemetery Remembrance Pavilion - Concept by Petrie Architects](../assets/remembrance-pavilion/toowong-cemetery-remembrance-pavilion-concept-4.jpg){ width="48%" class="full-width" } 
+
+![Interactive Honour Boards in the Toowong Cemetery Remembrance Pavilion - Concept by Petrie Architects](../assets/remembrance-pavilion/toowong-cemetery-remembrance-pavilion-concept-5.jpg){ width="48%" class="full-width" } ![Interactive Honour Boards in the Toowong Cemetery Remembrance Pavilion - Concept by Petrie Architects](../assets/remembrance-pavilion/toowong-cemetery-remembrance-pavilion-concept-6.jpg){ width="48%" class="full-width" } 
 
 ## How to sponsor
 
