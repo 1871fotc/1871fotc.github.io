@@ -20,6 +20,7 @@ We are applying for the federal **[Saluting Their Service](https://www.dva.gov.a
 ![Toowong Cemetery Remembrance Pavilion - Concept by Petrie Architects](../assets/remembrance-pavilion/toowong-cemetery-remembrance-pavilion-concept-1.jpg){ width="96%" class="full-width" } 
 
 We have received **[Stronger Communities](https://www.elizabethwatsonbrown.com/grants)** grant from our federal member, **[Elizabeth Watson-Brown](https://www.elizabethwatsonbrown.com)**, to verify our research on the 3500+ people who will be commemorated on the Honour Board.
+
 Two interactive screens will display the names of people who served and share their stories. Visitors can scan a QR code to save a person’s story and get directions to their gravesite.
 
 ![Interactive Honour Boards in the Toowong Cemetery Remembrance Pavilion - Concept by Petrie Architects](../assets/remembrance-pavilion/toowong-cemetery-remembrance-pavilion-concept-3.jpg){ width="96%" class="full-width" } 
@@ -95,7 +96,7 @@ Different sponsorship packages are available:
 
 The images below are from Petrie Architects and show the Remembrance Pavilion and Honour Board screens. The design blends in with the existing heritage-listed buildings and captures views to the Sword of Sacrifice and to soldier's graves in Portion 10.
 
-![Approaching the Toowong Cemetery Remembrance Pavilion - Concept by Petrie Architects](../assets/remembrance-pavilion/toowong-cemetery-remembrance-pavilion-concept-7.jpg){ width="48%" class="full-width" } ![Toowong Cemetery Remembrance Pavilion - Concept by Petrie Architects](../assets/remembrance-pavilion/toowong-cemetery-remembrance-pavilion-concept-1.jpg){ width="96%" class="full-width" } 
+![Approaching the Toowong Cemetery Remembrance Pavilion - Concept by Petrie Architects](../assets/remembrance-pavilion/toowong-cemetery-remembrance-pavilion-concept-7.jpg){ width="48%" class="full-width" } ![Toowong Cemetery Remembrance Pavilion - Concept by Petrie Architects](../assets/remembrance-pavilion/toowong-cemetery-remembrance-pavilion-concept-1.jpg){ width="48%" class="full-width" } 
 
 ![View though the Toowong Cemetery Remembrance Pavilion to the Sword of Sacrifice - Concept by Petrie Architects](../assets/remembrance-pavilion/toowong-cemetery-remembrance-pavilion-concept-2.jpg){ width="48%" class="full-width" } ![View though the Toowong Cemetery Remembrance Pavilion to soldier's graves - Concept by Petrie Architects](../assets/remembrance-pavilion/toowong-cemetery-remembrance-pavilion-concept-3.jpg){ width="45.5%" class="full-width" } 
 
