@@ -111,7 +111,7 @@ Add your contact details if you want your sponsorship returned if the project is
 
     **[Sponsor using Apple Pay, Google Pay or Credit Card](https://square.link/u/BZsUb6ck)**
     
-    ![Scan to sponsor using Square](../assets/donation-link-qr-code.png)
+    ![Scan to sponsor using Square](../assets/donation-link-qr-code.png){ .off-glb }
 
 
 -   :fontawesome-solid-piggy-bank:{ .lg .middle } &nbsp; **Sponsor using Direct Debit**
