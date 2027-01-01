@@ -14,6 +14,7 @@ search:
 We're raising funds for an Honour Board and Remembrance Pavilion in Toowong Cemetery to recognise the thousands of people who served their country in war, and who are now buried or remembered in Toowong Cemetery. Many of these men and women do not have a headstone or plaque to commemorate their service.
 
 **[Petrie Architects](https://www.petriearchitects.com.au)** and **[Saunders Havill](https://www.saundershavill.com)** surveying have generously donated their services to develop concept plans for the Remembrance Pavilion. 
+
 We are applying for the federal **[Saluting Their Service](https://www.dva.gov.au/about-us/grants-and-bursaries/community-grants-hub/saluting-their-service-commemorative-grants-program)** grant to partially fund construction.
 
 ![Toowong Cemetery Remembrance Pavilion - Concept by Petrie Architects](../assets/remembrance-pavilion/toowong-cemetery-remembrance-pavilion-concept-1.jpg){ width="96%" class="full-width" } 
@@ -32,7 +33,7 @@ Different sponsorship packages are available:
 <div class="grid cards" markdown>  
 
 
--   :lucide-gem:{ .lg .middle } &nbsp; **Diamond Sponsor** 
+-   :lucide-gem: { .lg .middle } &nbsp; **Diamond Sponsor** 
 
     ---
 
@@ -43,7 +44,7 @@ Different sponsorship packages are available:
     - Invitation to attend, speak and be acknowledge at the official opening ceremony
     - Presentation of a framed certificate of recognition at the official opening ceremony
 
--   :fontawesome-regular-star::fontawesome-regular-star::fontawesome-regular-star:{ .lg .middle } &nbsp; **Gold Sponsor**
+-   :fontawesome-regular-star: :fontawesome-regular-star: :fontawesome-regular-star: { .lg .middle } &nbsp; **Gold Sponsor**
   
     ---
 
@@ -53,7 +54,7 @@ Different sponsorship packages are available:
     - Invitation to attend the official opening ceremony
     - Framed certificate of recognition
 
--   :fontawesome-regular-star::fontawesome-regular-star:{ .lg .middle } &nbsp; **Silver Sponsor**
+-   :fontawesome-regular-star: :fontawesome-regular-star: { .lg .middle } &nbsp; **Silver Sponsor**
   
     ---
 
@@ -64,7 +65,7 @@ Different sponsorship packages are available:
     - Certificate of recognition
     
  
--   :fontawesome-regular-star:{ .lg .middle } &nbsp; **Bronze Sponsor**
+-   :fontawesome-regular-star: { .lg .middle } &nbsp; **Bronze Sponsor**
 
     ---
 
@@ -78,6 +79,8 @@ Different sponsorship packages are available:
 
 ## Why sponsor
 
+
+
 ## How to sponsor
 
 Add your contact details if you want your sponsorship returned if the project is unable to proceed.
@@ -85,25 +88,27 @@ Add your contact details if you want your sponsorship returned if the project is
 <div class="grid cards" markdown>  
 
 
--   :simple-square:{ .lg .middle } &nbsp; **Donate using Square**
+-   :simple-square:{ .lg .middle } &nbsp; **Sponsor using Square**
   
     ---
 
-    **[Donate using Apple Pay, Google Pay or Credit Card](https://square.link/u/BZsUb6ck)**
+    **[Sponsor using Apple Pay, Google Pay or Credit Card](https://square.link/u/BZsUb6ck)**
     
-    ![Scan to donate using Square](../assets/donation-link-qr-code.png)
+    ![Scan to sponsor using Square](../assets/donation-link-qr-code.png)
 
 
--   :fontawesome-solid-piggy-bank:{ .lg .middle } &nbsp; **Donate using Direct Debit**
+-   :fontawesome-solid-piggy-bank:{ .lg .middle } &nbsp; **Sponsor using Direct Debit**
   
     ---
 
-    **Transfer your donation directly into our bank account**:
+    **Transfer your sponsorship directly into our bank account**:
     
     - Branch: NAB Brisbane
     - BSB: 084034
     - Account Number: 522327844
-    - Reference: *your name*
+    - Reference: *your name and email*
+
+</div>
 
 
 ## Need to know more?
