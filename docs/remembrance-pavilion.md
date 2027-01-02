@@ -144,9 +144,6 @@ Add your contact details if you want your sponsorship returned if the project is
     ![Scan to sponsor using GoFundMe](../assets/donation-link-qr-code.png){ .off-glb }
 
 
-
-https://www.gofundme.com/en-au/discover/memorial-fundraiser
-
 </div>
 
 ## Need to know more?
