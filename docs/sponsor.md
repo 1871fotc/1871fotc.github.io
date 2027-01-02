@@ -17,13 +17,13 @@ We're raising funds for an Honour Board and Remembrance Pavilion in Toowong Ceme
 
 We are applying for the federal **[Saluting Their Service](https://www.dva.gov.au/about-us/grants-and-bursaries/community-grants-hub/saluting-their-service-commemorative-grants-program)** grant to partially fund construction.
 
-![Toowong Cemetery Remembrance Pavilion - Concept by Petrie Architects](../assets/remembrance-pavilion/toowong-cemetery-remembrance-pavilion-concept-1.jpg){ width="96%" class="full-width" } 
+![Toowong Cemetery Remembrance Pavilion - Concept by Petrie Architects](../assets/remembrance-pavilion/toowong-cemetery-remembrance-pavilion-concept-1.jpg){ width="96%" class="full-width" }{ .off-glb } 
 
 We have received **[Stronger Communities](https://www.elizabethwatsonbrown.com/grants)** grant from our federal member, **[Elizabeth Watson-Brown](https://www.elizabethwatsonbrown.com)**, to verify our research on the 3500+ people who will be commemorated on the Honour Board.
 
 Two interactive screens will display the names of people who served and share their stories. Visitors can scan a QR code to save a person’s story and get directions to their gravesite.
 
-![Interactive Honour Boards in the Toowong Cemetery Remembrance Pavilion - Concept by Petrie Architects](../assets/remembrance-pavilion/toowong-cemetery-remembrance-pavilion-concept-3.jpg){ width="96%" class="full-width" } 
+![Interactive Honour Boards in the Toowong Cemetery Remembrance Pavilion - Concept by Petrie Architects](../assets/remembrance-pavilion/toowong-cemetery-remembrance-pavilion-concept-3.jpg){ width="96%" class="full-width" .off-glb } 
 
 We're seeking the necessary approvals and hope to start construction in 2027. But we’re $100,000 short. 
 
