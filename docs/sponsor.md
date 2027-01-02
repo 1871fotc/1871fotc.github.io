@@ -7,7 +7,7 @@ search:
 
 --8<-- "snippets/hide-nav.html"
 
-# Toowong Cemetery Remembrance Pavilion and Honour Board 
+# Remembrance Pavilion and Honour Board 
 
 We're raising funds for an Honour Board and Remembrance Pavilion in Toowong Cemetery to recognise the thousands of people who served their country in war, and who are now buried or remembered in Toowong Cemetery. Many of these men and women do not have a headstone or plaque to commemorate their service.
 
@@ -202,7 +202,7 @@ Thanks to all our generous sponsors and supporters. 💜
 
 - this could be your small business
 
-### :custom-flower-poppy: &nbsp; Remembrance Pavilion Supporters
+### :custom-flower-poppy:{ .poppy } &nbsp; Remembrance Pavilion Supporters
 
 - this could be you
 - and you
