@@ -32,7 +32,7 @@ Different sponsorship packages are available:
 <div class="grid cards" markdown>  
 
 
--   :lucide-gem:{ .lg .middle } &nbsp; **Diamond Sponsor** 
+-   :lucide-gem:{ .lg .middle .diamond } &nbsp; **Diamond Sponsor** 
 
     ---
 
@@ -43,7 +43,7 @@ Different sponsorship packages are available:
     - Invitation to attend, speak and be acknowledge at the official opening ceremony
     - Presentation of a framed certificate of recognition at the official opening ceremony
 
--   :fontawesome-regular-star:{ .lg .middle } :fontawesome-regular-star:{ .lg .middle } :fontawesome-regular-star:{ .lg .middle } &nbsp; **Gold Sponsor**
+-   :fontawesome-solid-star:{ .lg .middle .gold } &nbsp; **Gold Sponsor**
   
     ---
 
@@ -53,7 +53,7 @@ Different sponsorship packages are available:
     - Invitation to attend the official opening ceremony
     - Framed certificate of recognition
 
--   :fontawesome-regular-star:{ .lg .middle } :fontawesome-regular-star:{ .lg .middle } &nbsp; **Silver Sponsor**
+-   :fontawesome-solid-circle:{ .lg .middle .silver } &nbsp; **Silver Sponsor**
   
     ---
 
@@ -64,7 +64,7 @@ Different sponsorship packages are available:
     - Certificate of recognition
     
  
--   :fontawesome-regular-star:{ .lg .middle } &nbsp; **Bronze Sponsor**
+-   :fontawesome--solid-circle:{ .lg .middle .bronze } &nbsp; **Bronze Sponsor**
 
     ---
 
@@ -178,7 +178,7 @@ Thank you to all our generous sponsors and supporters.
 - **[Stronger Communities](https://www.elizabethwatsonbrown.com/grants)** - **[Elizabeth Watson-Brown](https://www.elizabethwatsonbrown.com)**
 
 
-### :lucide-gem: &nbsp; **Diamond Sponsors**
+### :lucide-gem:{ .diamond} &nbsp; **Diamond Sponsors**
 
 - this could be you or your organisation
 
@@ -188,15 +188,15 @@ Thank you to all our generous sponsors and supporters.
 - **[Petrie Architects](https://www.petriearchitects.com.au)** 
 - **[Saunders Havill](https://www.saundershavill.com)**  
 
-### :fontawesome-regular-star: :fontawesome-regular-star: :fontawesome-regular-star: &nbsp; **Gold Sponsors**
+### :fontawesome-solid-star:{ .gold} &nbsp; **Gold Sponsors**
 
 - this could be you or your organisation
 
-### :fontawesome-regular-star: :fontawesome-regular-star: &nbsp; Silver Sponsors
+### :fontawesome-solid-circle:{ .silver } :fontawesome-regular-star: &nbsp; Silver Sponsors
 
 - this could be you or your organisation
 
-### :fontawesome-regular-star: &nbsp; Bronze Sponsors
+### :fontawesome-solid-circle:{ .bronze } &nbsp; Bronze Sponsors
 
 - this could be your small business
 
