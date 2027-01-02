@@ -27,6 +27,30 @@ We're seeking the necessary approvals and hope to start construction in 2027. Bu
 
 **Can you help build the Toowong Cemetery Remembrance Pavilion and Honour Board?**
 
+## Concept plans
+
+The images below are from Petrie Architects and show the Remembrance Pavilion and Honour Board screens. The design blends in with the existing heritage-listed buildings and captures views to the Sword of Sacrifice and to soldier's graves in Portion 10.
+
+![Approaching the Toowong Cemetery Remembrance Pavilion - Concept by Petrie Architects](../assets/remembrance-pavilion/toowong-cemetery-remembrance-pavilion-concept-7.jpg){ width="48%" class="full-width" } ![Toowong Cemetery Remembrance Pavilion - Concept by Petrie Architects](../assets/remembrance-pavilion/toowong-cemetery-remembrance-pavilion-concept-1.jpg){ width="48%" class="full-width" } 
+
+![View though the Toowong Cemetery Remembrance Pavilion to the Sword of Sacrifice - Concept by Petrie Architects](../assets/remembrance-pavilion/toowong-cemetery-remembrance-pavilion-concept-2.jpg){ width="48%" class="full-width" } ![View though the Toowong Cemetery Remembrance Pavilion to soldier's graves - Concept by Petrie Architects](../assets/remembrance-pavilion/toowong-cemetery-remembrance-pavilion-concept-3.jpg){ width="48%" class="full-width" } 
+
+![The Toowong Cemetery Remembrance Pavilion is a low maintenance structure, with a design that captures important views - Concept by Petrie Architects](../assets/remembrance-pavilion/toowong-cemetery-remembrance-pavilion-concept-9.jpg){ width="48%" class="full-width" } ![A path connects the Toowong Cemetery Remembrance Pavilion to the Flag-pole and Stone of Remembrance - Concept by Petrie Architects](../assets/remembrance-pavilion/toowong-cemetery-remembrance-pavilion-concept-4.jpg){ width="48%" class="full-width" }
+
+![The Toowong Cemetery Remembrance Pavilion offers a place to rest, discover and reflect. Screens and signs will tell important stories - Concept by Petrie Architects](../assets/remembrance-pavilion/toowong-cemetery-remembrance-pavilion-concept-6.jpg){ width="48%" class="full-width" } ![A backlit feature at the entrance to the Toowong Cemetery Remembrance Pavilion - Concept by Petrie Architects](../assets/remembrance-pavilion/toowong-cemetery-remembrance-pavilion-concept-8.jpg){ width="48%" class="full-width" } 
+
+## Why sponsor
+
+By becoming a sponsor, your organisation will:
+
+- Demonstrate a commitment to Australian military remembrance
+- Support the preservation of Queensland's history and heritage
+- Contribute to an important community education initiative
+- Help families discover and preserve the stories of their ancestors
+- Associate your organisation with a lasting public heritage project
+
+This is an opportunity to make a contribution that will continue to benefit the community for generations.
+
 ## Sponsorship packages
 Different sponsorship packages are available:
 
@@ -85,29 +109,7 @@ Different sponsorship packages are available:
 
 </div>
 
-## Why sponsor
 
-By becoming a sponsor, your organisation will:
-
-- Demonstrate a commitment to Australian military remembrance
-- Support the preservation of Queensland's history and heritage
-- Contribute to an important community education initiative
-- Help families discover and preserve the stories of their ancestors
-- Associate your organisation with a lasting public heritage project
-
-This is an opportunity to make a contribution that will continue to benefit the community for generations.
-
-## Concept plans
-
-The images below are from Petrie Architects and show the Remembrance Pavilion and Honour Board screens. The design blends in with the existing heritage-listed buildings and captures views to the Sword of Sacrifice and to soldier's graves in Portion 10.
-
-![Approaching the Toowong Cemetery Remembrance Pavilion - Concept by Petrie Architects](../assets/remembrance-pavilion/toowong-cemetery-remembrance-pavilion-concept-7.jpg){ width="48%" class="full-width" } ![Toowong Cemetery Remembrance Pavilion - Concept by Petrie Architects](../assets/remembrance-pavilion/toowong-cemetery-remembrance-pavilion-concept-1.jpg){ width="48%" class="full-width" } 
-
-![View though the Toowong Cemetery Remembrance Pavilion to the Sword of Sacrifice - Concept by Petrie Architects](../assets/remembrance-pavilion/toowong-cemetery-remembrance-pavilion-concept-2.jpg){ width="48%" class="full-width" } ![View though the Toowong Cemetery Remembrance Pavilion to soldier's graves - Concept by Petrie Architects](../assets/remembrance-pavilion/toowong-cemetery-remembrance-pavilion-concept-3.jpg){ width="48%" class="full-width" } 
-
-![The Toowong Cemetery Remembrance Pavilion is a low maintenance structure, with a design that captures important views - Concept by Petrie Architects](../assets/remembrance-pavilion/toowong-cemetery-remembrance-pavilion-concept-9.jpg){ width="48%" class="full-width" } ![A path connects the Toowong Cemetery Remembrance Pavilion to the Flag-pole and Stone of Remembrance - Concept by Petrie Architects](../assets/remembrance-pavilion/toowong-cemetery-remembrance-pavilion-concept-4.jpg){ width="48%" class="full-width" }
-
-![The Toowong Cemetery Remembrance Pavilion offers a place to rest, discover and reflect. Screens and signs will tell important stories - Concept by Petrie Architects](../assets/remembrance-pavilion/toowong-cemetery-remembrance-pavilion-concept-6.jpg){ width="48%" class="full-width" } ![A backlit feature at the entrance to the Toowong Cemetery Remembrance Pavilion - Concept by Petrie Architects](../assets/remembrance-pavilion/toowong-cemetery-remembrance-pavilion-concept-8.jpg){ width="48%" class="full-width" } 
 
 ## How to sponsor
 
@@ -166,7 +168,7 @@ Sorry: Donations and sponsorships are not tax deductible.
 
 
 
-## Sponsors
+## Our Sponsors and Supporters
 
 Thank you to all our generous sponsors and supporters. 
 
