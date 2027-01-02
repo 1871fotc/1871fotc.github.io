@@ -17,7 +17,7 @@ We're raising funds for an Honour Board and Remembrance Pavilion in Toowong Ceme
 
 We are applying for the federal **[Saluting Their Service](https://www.dva.gov.au/about-us/grants-and-bursaries/community-grants-hub/saluting-their-service-commemorative-grants-program)** grant to partially fund construction.
 
-![Toowong Cemetery Remembrance Pavilion - Concept by Petrie Architects](../assets/remembrance-pavilion/toowong-cemetery-remembrance-pavilion-concept-1.jpg){ width="96%" class="full-width" }{ .off-glb } 
+![Toowong Cemetery Remembrance Pavilion - Concept by Petrie Architects](../assets/remembrance-pavilion/toowong-cemetery-remembrance-pavilion-concept-1.jpg){ width="96%" class="full-width" .off-glb } 
 
 We have received **[Stronger Communities](https://www.elizabethwatsonbrown.com/grants)** grant from our federal member, **[Elizabeth Watson-Brown](https://www.elizabethwatsonbrown.com)**, to verify our research on the 3500+ people who will be commemorated on the Honour Board.
 
