@@ -89,7 +89,7 @@ Different sponsorship packages are available:
     - Certificate of recognition
     
  
--   :fontawesome-solid-circle:{ .lg .middle .bronze } &nbsp; **Bronze Sponsor**
+-   :custom-badge:{ .lg .middle .bronze } &nbsp; **Bronze Sponsor**
 
     ---
 
