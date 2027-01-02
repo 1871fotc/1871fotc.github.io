@@ -128,20 +128,20 @@ Add your contact details if you want your sponsorship returned if the project is
     - Account Number: 522327844
     - Reference: *your name and email*
 
--   :simple-square:{ .lg .middle } &nbsp; **Sponsor using Square**
+-   :simple-square:{ .lg .middle } &nbsp; **[Sponsor using Square](https://square.link/u/BZsUb6ck)**
   
     ---
 
-    **[Sponsor using Apple Pay, Google Pay or Credit Card](https://square.link/u/BZsUb6ck)**
+    **Sponsor using Apple Pay, Google Pay or Credit Card**
     
     ![Scan to sponsor using Square](../assets/donation-link-qr-code.png){ .off-glb }
 
 
--   :custom-gofundme:{ .lg .middle } &nbsp; **Sponsor using GoFundMe**
+-   :custom-gofundme:{ .lg .middle } &nbsp; **[Sponsor using GoFundMe](https://www.gofundme.com/en-au/discover/memorial-fundraiser)**
   
     ---
 
-    **[Sponsor via GoFundMe](https://square.link/u/BZsUb6ck)**
+    **Sponsor via GoFundMe**
     
     ![Scan to sponsor using GoFundMe](../assets/donation-link-qr-code.png){ .off-glb }
 
