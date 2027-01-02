@@ -174,28 +174,28 @@ Sorry: Donations and sponsorships are not tax deductible.
 
 Thanks to all our generous sponsors and supporters. 💜
 
-### :lucide-gem: Diamond Sponsors
+### :lucide-gem: &nbsp; **Diamond Sponsors**
 
 - this could be you or your organisation
 
-### In-kind Sponsors
+### :fontawesome-solid-hand-holding-heart: **In-kind Sponsors**
 
 - **[Petrie Architects](https://www.petriearchitects.com.au)** 
-- **[Saunders Havill](https://www.saundershavill.com)** surveying 
+- **[Saunders Havill](https://www.saundershavill.com)**  
 
-### :fontawesome-regular-star: :fontawesome-regular-star: :fontawesome-regular-star:Gold Sponsors
-
-- this could be you or your organisation
-- 
-### :fontawesome-regular-star: :fontawesome-regular-star: Silver Sponsors
+### :fontawesome-regular-star: :fontawesome-regular-star: :fontawesome-regular-star: &nbsp; Gold Sponsors
 
 - this could be you or your organisation
 
-### :fontawesome-regular-star: Bronze Sponsors
+### :fontawesome-regular-star: :fontawesome-regular-star: &nbsp; Silver Sponsors
+
+- this could be you or your organisation
+
+### :fontawesome-regular-star: &nbsp; Bronze Sponsors
 
 - this could be your small business
 
-### :custom-flower-poppy: Remembrance Pavilion Supporters
+### :custom-flower-poppy: &nbsp; Remembrance Pavilion Supporters
 
 - this could be you
 - and you
