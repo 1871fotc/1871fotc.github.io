@@ -27,6 +27,7 @@ We're seeking the necessary approvals and hope to start construction in 2027. Bu
 
 **Can you help build the Toowong Cemetery Remembrance Pavilion and Honour Board?**
 
+## Sponsorship packages
 Different sponsorship packages are available:
 
 <div class="grid cards" markdown>  
@@ -53,7 +54,7 @@ Different sponsorship packages are available:
     - Invitation to attend the official opening ceremony
     - Framed certificate of recognition
 
--   :fontawesome-solid-circle:{ .lg .middle .silver } &nbsp; **Silver Sponsor**
+-   :fontawesome-solid-certificate:{ .lg .middle .silver } &nbsp; **Silver Sponsor**
   
     ---
 
@@ -96,7 +97,7 @@ By becoming a sponsor, your organisation will:
 
 This is an opportunity to make a contribution that will continue to benefit the community for generations.
 
-## Concept Plans
+## Concept plans
 
 The images below are from Petrie Architects and show the Remembrance Pavilion and Honour Board screens. The design blends in with the existing heritage-listed buildings and captures views to the Sword of Sacrifice and to soldier's graves in Portion 10.
 
@@ -192,7 +193,7 @@ Thank you to all our generous sponsors and supporters.
 
 - this could be you or your organisation
 
-### :fontawesome-solid-circle:{ .silver } :fontawesome-regular-star: &nbsp; Silver Sponsors
+### :fontawesome-solid-certificate:{ .silver }  &nbsp; Silver Sponsors
 
 - this could be you or your organisation
 
