@@ -84,7 +84,6 @@ Different sponsorship packages are available:
 
 </div>
 
-
 ## Why sponsor
 
 By becoming a sponsor, your organisation will:
@@ -149,7 +148,6 @@ https://www.gofundme.com/en-au/discover/memorial-fundraiser
 
 </div>
 
-
 ## Need to know more?
 
 ### What if the project can't proceed?
@@ -172,7 +170,7 @@ Sorry: Donations and sponsorships are not tax deductible.
 
 ## Sponsors
 
-Thanks to all our generous sponsors and supporters. 
+Thank you to all our generous sponsors and supporters. 
 
 
 ### :fontawesome-solid-heart:{ .deep-purple } &nbsp; **Grant providers**
