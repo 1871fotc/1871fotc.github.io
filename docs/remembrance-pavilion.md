@@ -196,7 +196,7 @@ Thank you to all our generous sponsors and supporters.
 
 - this could be you or your organisation
 
-### :fontawesome-solid-circle:{ .bronze } &nbsp; Bronze Sponsors
+### :custom-badge:{ .bronze } &nbsp; Bronze Sponsors
 
 - this could be your small business
 
