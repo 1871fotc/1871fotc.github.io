@@ -99,8 +99,6 @@ By becoming a sponsor, your organisation will:
 
 This is an opportunity to make a contribution that will continue to benefit the community for generations.
 
-
-
 ## Concept Plans
 
 The images below are from Petrie Architects and show the Remembrance Pavilion and Honour Board screens. The design blends in with the existing heritage-listed buildings and captures views to the Sword of Sacrifice and to soldier's graves in Portion 10.
@@ -119,6 +117,16 @@ Add your contact details if you want your sponsorship returned if the project is
 
 <div class="grid cards" markdown>  
 
+-   :fontawesome-solid-piggy-bank:{ .lg .middle } &nbsp; **Sponsor using Direct Debit**
+  
+    ---
+
+    **Transfer your sponsorship directly into our bank account** (preferred)
+    
+    - Branch: NAB Brisbane
+    - BSB: 084034
+    - Account Number: 522327844
+    - Reference: *your name and email*
 
 -   :simple-square:{ .lg .middle } &nbsp; **Sponsor using Square**
   
@@ -129,16 +137,17 @@ Add your contact details if you want your sponsorship returned if the project is
     ![Scan to sponsor using Square](../assets/donation-link-qr-code.png){ .off-glb }
 
 
--   :fontawesome-solid-piggy-bank:{ .lg .middle } &nbsp; **Sponsor using Direct Debit**
+-   :custom-gofundme:{ .lg .middle } &nbsp; **Sponsor using GoFundMe**
   
     ---
 
-    **Transfer your sponsorship directly into our bank account**:
+    **[Sponsor via GoFundMe](https://square.link/u/BZsUb6ck)**
     
-    - Branch: NAB Brisbane
-    - BSB: 084034
-    - Account Number: 522327844
-    - Reference: *your name and email*
+    ![Scan to sponsor using GoFundMe](../assets/donation-link-qr-code.png){ .off-glb }
+
+
+
+https://www.gofundme.com/en-au/discover/memorial-fundraiser
 
 </div>
 
@@ -163,4 +172,25 @@ Sorry: Donations and sponsorships are not tax deductible.
 
 
 
+## Sponsors
+
+### Diamond Sponsors
+
+> Placeholder
+
+### Gold Sponsors
+
+> Placeholder
+
+### Silver Sponsors
+
+> Placeholder
+
+### Bronze Sponsors
+
+> Placeholder
+
+### Remembrance Pavilion Supporters
+
+> Placeholder
 
