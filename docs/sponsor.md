@@ -74,7 +74,7 @@ Different sponsorship packages are available:
     - Certificate of recognition
 
  
--   :custom-flower-poppy:{ .lg .middle } &nbsp; **Remembrance Pavilion Supporter**
+-   :custom-flower-poppy:{ .lg .middle .poppy } &nbsp; **Remembrance Pavilion Supporter**
 
     ---
 
@@ -172,10 +172,10 @@ Sorry: Donations and sponsorships are not tax deductible.
 
 ## Sponsors
 
-Thanks to all our generous sponsors and supporters. 💜
+Thanks to all our generous sponsors and supporters. 
 
 
-### :fontawesome-solid-hand-holding-heart: &nbsp; **Grant providers**
+### :fontawesome-solid-heart:{ .deep-purple } &nbsp; **Grant providers**
 
 - **[Stronger Communities](https://www.elizabethwatsonbrown.com/grants)** - **[Elizabeth Watson-Brown](https://www.elizabethwatsonbrown.com)**
 
