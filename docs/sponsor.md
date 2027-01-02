@@ -1,5 +1,5 @@
 ---
-title: Sponsor the Toowong Cemetery Remembrance Pavilion
+title: Sponsor the Toowong Cemetery Remembrance Pavilion and Honour Board
 description: How to support the construction of the Toowong Cemetery Remembrance Pavilion and Honour Board
 search:
   exclude: true
@@ -7,7 +7,7 @@ search:
 
 --8<-- "snippets/hide-nav.html"
 
-# Sponsor the Toowong Cemetery Remembrance Pavilion and Honour Board 
+# Toowong Cemetery Remembrance Pavilion and Honour Board 
 
 We're raising funds for an Honour Board and Remembrance Pavilion in Toowong Cemetery to recognise the thousands of people who served their country in war, and who are now buried or remembered in Toowong Cemetery. Many of these men and women do not have a headstone or plaque to commemorate their service.
 
@@ -178,12 +178,12 @@ Thanks to all our generous sponsors and supporters. 💜
 
 - this could be you or your organisation
 
-### :fontawesome-solid-hand-holding-heart: **In-kind Sponsors**
+### :fontawesome-solid-hand-holding-heart: &nbsp; **In-kind Sponsors**
 
 - **[Petrie Architects](https://www.petriearchitects.com.au)** 
 - **[Saunders Havill](https://www.saundershavill.com)**  
 
-### :fontawesome-regular-star: :fontawesome-regular-star: :fontawesome-regular-star: &nbsp; Gold Sponsors
+### :fontawesome-regular-star: :fontawesome-regular-star: :fontawesome-regular-star: &nbsp; **Gold Sponsors**
 
 - this could be you or your organisation
 
