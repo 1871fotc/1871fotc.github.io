@@ -174,9 +174,16 @@ Sorry: Donations and sponsorships are not tax deductible.
 
 Thanks to all our generous sponsors and supporters. 💜
 
+
+### :fontawesome-solid-hand-holding-heart: &nbsp; **Grant providers**
+
+- **[Stronger Communities](https://www.elizabethwatsonbrown.com/grants)** - **[Elizabeth Watson-Brown](https://www.elizabethwatsonbrown.com)**
+
+
 ### :lucide-gem: &nbsp; **Diamond Sponsors**
 
 - this could be you or your organisation
+
 
 ### :fontawesome-solid-hand-holding-heart: &nbsp; **In-kind Sponsors**
 
